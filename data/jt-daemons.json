@@ -1,0 +1,1664 @@
+{
+ "id": "jt-daemons",
+ "name": "Journal Tactica – Daemons of Slaanesh and Tzeentch",
+ "lang": "en",
+ "army": "dmn",
+ "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN) ; Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+ "units": [
+  {
+   "id": "dmn-ascendant-lord-slaanesh",
+   "name": "Ascendant Lord of Slaanesh",
+   "lang": "en",
+   "role": "QG",
+   "points": 300,
+   "models": [
+    {
+     "name": "Ascendant Lord of Slaanesh",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Ascendant Lord of Slaanesh",
+     "stats": [
+      "7",
+      "6",
+      "5",
+      "6",
+      "6",
+      "6",
+      "5",
+      "4",
+      "9",
+      "9",
+      "9",
+      "7",
+      "2+",
+      "4+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Tormentor blade"
+   ],
+   "rules": [
+    "Bulky (5)",
+    "Champion of the Dark Gods",
+    "Eternal Warrior (1)",
+    "Fear (1)",
+    "Hedonists",
+    "Soporific Musk",
+    "Blissful Pain"
+   ],
+   "types": [
+    "Infantry (Champion, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh",
+    "Psyker"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "This Model may have its tormentor blade exchanged for one tormentor greatblade for +15 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Tormentor greatblade",
+       "points": 15
+      }
+     ],
+     "replaces": [
+      "Tormentor blade"
+     ]
+    },
+    {
+     "text": "This Model may be given wings for +40 Points (it gains the Antigrav Sub-Type).",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Wings",
+       "points": 40
+      }
+     ]
+    },
+    {
+     "text": "This Model may have one of the following Psychic Disciplines.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Enraptura",
+       "points": 20
+      },
+      {
+       "name": "Biomancy",
+       "points": 20
+      },
+      {
+       "name": "Telepathy",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-keeper-of-secrets",
+   "name": "Keeper of Secrets",
+   "lang": "en",
+   "role": "SG",
+   "points": 400,
+   "models": [
+    {
+     "name": "Keeper of Secrets",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Keeper of Secrets",
+     "stats": [
+      "10",
+      "6",
+      "6",
+      "5",
+      "6",
+      "6",
+      "7",
+      "6",
+      "10",
+      "11",
+      "10",
+      "12",
+      "2+",
+      "4+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Shimmerblade"
+   ],
+   "rules": [
+    "Bulky (8)",
+    "Eternal Warrior (2)",
+    "Fear (1)",
+    "Primal Terror",
+    "Hedonists",
+    "Soporific Musk"
+   ],
+   "types": [
+    "Paragon (Unique, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh",
+    "Psyker"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "This Model may have its shimmerblade exchanged for one shimmerspear and shield.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Shimmerspear and shield",
+       "points": 0
+      }
+     ],
+     "replaces": [
+      "Shimmerblade"
+     ]
+    },
+    {
+     "text": "This Model may have one of the following Psychic Disciplines.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Enraptura",
+       "points": 20
+      },
+      {
+       "name": "Biomancy",
+       "points": 20
+      },
+      {
+       "name": "Telepathy",
+       "points": 20
+      }
+     ]
+    }
+   ],
+   "limit": 1
+  },
+  {
+   "id": "dmn-herald-of-slaanesh",
+   "name": "Herald of Slaanesh",
+   "lang": "en",
+   "role": "EM",
+   "points": 135,
+   "models": [
+    {
+     "name": "Herald of Slaanesh",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Herald of Slaanesh",
+     "stats": [
+      "7",
+      "5",
+      "3",
+      "5",
+      "3",
+      "3",
+      "5",
+      "4",
+      "8",
+      "8",
+      "9",
+      "8",
+      "4+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Ripclaws"
+   ],
+   "rules": [
+    "Eternal Warrior (1)",
+    "Fast (1)",
+    "Fear (1)",
+    "Hedonists",
+    "Herald of Unreality",
+    "Impact (I)",
+    "Soporific Musk",
+    "Blissful Pain",
+    "Enraptura"
+   ],
+   "types": [
+    "Infantry (Command, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh",
+    "Psyker"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "id": "dmn-daemonettes",
+   "name": "Daemonettes",
+   "lang": "en",
+   "role": "TR",
+   "points": 140,
+   "models": [
+    {
+     "name": "Daemonette",
+     "count": 10
+    }
+   ],
+   "extra": {
+    "model": "Daemonette",
+    "max": 10,
+    "points": 12
+   },
+   "profiles": [
+    {
+     "name": "Daemonette",
+     "stats": [
+      "7",
+      "4",
+      "4",
+      "4",
+      "3",
+      "1",
+      "4",
+      "2",
+      "7",
+      "7",
+      "8",
+      "7",
+      "5+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Razorclaws"
+   ],
+   "rules": [
+    "Exquisite Suffering",
+    "Fast (1)",
+    "Fear (1)",
+    "Hedonists",
+    "Impact (I)",
+    "Soporific Musk"
+   ],
+   "types": [
+    "Infantry (Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "One Model in this Unit may have one Totem of Dominion selected for it for +20 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Totem of Dominion",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-slaaneshi-seekers",
+   "name": "Slaaneshi Seekers",
+   "lang": "en",
+   "role": "AR",
+   "points": 90,
+   "models": [
+    {
+     "name": "Slaaneshi Seeker",
+     "count": 5
+    }
+   ],
+   "extra": {
+    "model": "Slaaneshi Seeker",
+    "max": 5,
+    "points": 18
+   },
+   "profiles": [
+    {
+     "name": "Slaaneshi Seeker",
+     "stats": [
+      "12",
+      "4",
+      "4",
+      "4",
+      "4",
+      "2",
+      "4",
+      "2",
+      "7",
+      "7",
+      "8",
+      "7",
+      "5+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Razorclaws"
+   ],
+   "rules": [
+    "Bulky (2)",
+    "Exquisite Suffering",
+    "Fear (1)",
+    "Hedonists",
+    "Impact (I)",
+    "Outflank",
+    "Soporific Musk",
+    "Vanguard (3)"
+   ],
+   "types": [
+    "Cavalry (Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "One Model in this Unit may have one Totem of Dominion selected for it for +20 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Totem of Dominion",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-slaaneshi-fiends",
+   "name": "Slaaneshi Fiends",
+   "lang": "en",
+   "role": "AL",
+   "points": 150,
+   "models": [
+    {
+     "name": "Slaaneshi Fiend",
+     "count": 3
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Slaaneshi Fiend",
+     "stats": [
+      "8",
+      "4",
+      "2",
+      "5",
+      "5",
+      "5",
+      "4",
+      "3",
+      "6",
+      "7",
+      "7",
+      "6",
+      "4+",
+      "5+"
+     ]
+    },
+    {
+     "name": "Slaaneshi Fiendlord",
+     "stats": [
+      "8",
+      "4",
+      "2",
+      "5",
+      "5",
+      "5",
+      "4",
+      "4",
+      "7",
+      "7",
+      "7",
+      "6",
+      "4+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Great razorclaws"
+   ],
+   "rules": [
+    "Bulky (4)",
+    "Fear (1)",
+    "Hedonists",
+    "Impact (A)",
+    "Soporific Musk"
+   ],
+   "types": [
+    "Slaaneshi Fiend: Infantry (Malefic)",
+    "Slaaneshi Fiendlord: Infantry (Sergeant, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Slaanesh"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "One Slaaneshi Fiend may be upgraded to a Slaaneshi Fiendlord (gains the Champion Sub-Type) for +20 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Slaaneshi Fiendlord",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-ascendant-lord-tzeentch",
+   "name": "Ascendant Lord of Tzeentch",
+   "lang": "en",
+   "role": "QG",
+   "points": 300,
+   "models": [
+    {
+     "name": "Ascendant Lord",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Ascendant Lord",
+     "stats": [
+      "7",
+      "6",
+      "5",
+      "6",
+      "6",
+      "6",
+      "5",
+      "4",
+      "9",
+      "9",
+      "9",
+      "7",
+      "2+",
+      "4+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Changeblade"
+   ],
+   "rules": [
+    "Bulky (5)",
+    "Champion of the Dark Gods",
+    "Convocators",
+    "Eternal Warrior (1)",
+    "Fear (1)",
+    "Master of Fates"
+   ],
+   "types": [
+    "Infantry (Champion, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch",
+    "Psyker",
+    "Fateweaver"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "options": [
+    {
+     "text": "This Model may have its changeblade exchanged for one great changeblade for +15 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Great changeblade",
+       "points": 15
+      }
+     ],
+     "replaces": [
+      "Changeblade"
+     ]
+    },
+    {
+     "text": "This Model may be given wings for +40 Points (it gains the Antigrav Sub-Type).",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Wings",
+       "points": 40
+      }
+     ]
+    },
+    {
+     "text": "This Model may have up to two of the following Psychic Disciplines.",
+     "max": 2,
+     "choices": [
+      {
+       "name": "Fateweaving",
+       "points": 20
+      },
+      {
+       "name": "Pyromancy",
+       "points": 10
+      },
+      {
+       "name": "Telekinesis",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-lord-of-change",
+   "name": "Lord of Change",
+   "lang": "en",
+   "role": "SG",
+   "points": 400,
+   "models": [
+    {
+     "name": "Lord of Change",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Lord of Change",
+     "stats": [
+      "10",
+      "6",
+      "6",
+      "6",
+      "6",
+      "7",
+      "6",
+      "6",
+      "10",
+      "10",
+      "11",
+      "12",
+      "2+",
+      "4+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Baleful glare",
+    "Staff of Tzeentch"
+   ],
+   "rules": [
+    "Bulky (8)",
+    "Convocators",
+    "Eternal Warrior (2)",
+    "Fear (1)",
+    "Primal Terror",
+    "Tides of Change"
+   ],
+   "types": [
+    "Paragon (Unique, Antigrav, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch",
+    "Psyker",
+    "Fateweaver"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "options": [
+    {
+     "text": "This Model may have up to two of the following Psychic Disciplines.",
+     "max": 2,
+     "choices": [
+      {
+       "name": "Fateweaving",
+       "points": 20
+      },
+      {
+       "name": "Pyromancy",
+       "points": 10
+      },
+      {
+       "name": "Telekinesis",
+       "points": 20
+      }
+     ]
+    }
+   ],
+   "limit": 1
+  },
+  {
+   "id": "dmn-herald-of-tzeentch",
+   "name": "Herald of Tzeentch",
+   "lang": "en",
+   "role": "EM",
+   "points": 135,
+   "models": [
+    {
+     "name": "Herald of Tzeentch",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Herald of Tzeentch",
+     "stats": [
+      "7",
+      "5",
+      "3",
+      "5",
+      "4",
+      "3",
+      "5",
+      "4",
+      "8",
+      "8",
+      "9",
+      "8",
+      "4+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Ætherblade"
+   ],
+   "rules": [
+    "Bulky (3)",
+    "Convocators",
+    "Eternal Warrior (1)",
+    "Fear (1)",
+    "Herald of Unreality",
+    "Master of Fates"
+   ],
+   "types": [
+    "Infantry (Command, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch",
+    "Psyker",
+    "Fateweaver"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "options": [
+    {
+     "text": "This Model may have its ætherblade exchanged for one staff of change.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Staff of change",
+       "points": 0
+      }
+     ],
+     "replaces": [
+      "Ætherblade"
+     ]
+    },
+    {
+     "text": "This Model may have up to two of the following Psychic Disciplines.",
+     "max": 2,
+     "choices": [
+      {
+       "name": "Fateweaving",
+       "points": 20
+      },
+      {
+       "name": "Pyromancy",
+       "points": 10
+      },
+      {
+       "name": "Telekinesis",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-horrors-of-tzeentch",
+   "name": "Horrors of Tzeentch",
+   "lang": "en",
+   "role": "TR",
+   "points": 140,
+   "models": [
+    {
+     "name": "Pink Horror",
+     "count": 10
+    }
+   ],
+   "extra": {
+    "model": "Pink Horror",
+    "max": 10,
+    "points": 12
+   },
+   "profiles": [
+    {
+     "name": "Pink Horror",
+     "stats": [
+      "7",
+      "4",
+      "4",
+      "4",
+      "4",
+      "1",
+      "4",
+      "2",
+      "7",
+      "7",
+      "8",
+      "7",
+      "5+",
+      "5+"
+     ]
+    },
+    {
+     "name": "Blue Horror",
+     "stats": [
+      "7",
+      "3",
+      "3",
+      "3",
+      "4",
+      "1",
+      "3",
+      "1",
+      "7",
+      "7",
+      "8",
+      "7",
+      "5+",
+      "6+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Coruscating grasp",
+    "Warpfire"
+   ],
+   "rules": [
+    "Convocators",
+    "Fear (1)",
+    "Infernal Mitosis"
+   ],
+   "types": [
+    "Pink Horror: Infantry (Malefic)",
+    "Blue Horror: Infantry (Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "options": [
+    {
+     "text": "One Model in this Unit may have one Totem of Dominion selected for it for +20 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Totem of Dominion",
+       "points": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-flamers-of-tzeentch",
+   "name": "Flamers of Tzeentch",
+   "lang": "en",
+   "role": "AP",
+   "points": 90,
+   "models": [
+    {
+     "name": "Flamer of Tzeentch",
+     "count": 3
+    }
+   ],
+   "extra": {
+    "model": "Flamer of Tzeentch",
+    "max": 6,
+    "points": 30
+   },
+   "profiles": [
+    {
+     "name": "Flamer of Tzeentch",
+     "stats": [
+      "10",
+      "2",
+      "2",
+      "4",
+      "4",
+      "3",
+      "4",
+      "1",
+      "7",
+      "6",
+      "8",
+      "6",
+      "4+",
+      "5+"
+     ]
+    },
+    {
+     "name": "Exalted Flamer of Tzeentch",
+     "stats": [
+      "10",
+      "2",
+      "2",
+      "5",
+      "4",
+      "5",
+      "4",
+      "2",
+      "7",
+      "6",
+      "8",
+      "6",
+      "4+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Changefire"
+   ],
+   "rules": [
+    "Convocators",
+    "Fear (1)",
+    "Move Through Cover",
+    "Support Unit (1)"
+   ],
+   "types": [
+    "Flamer: Infantry (Malefic)",
+    "Exalted Flamer: Infantry (Sergeant, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "options": [
+    {
+     "text": "One Flamer of Tzeentch may be upgraded to an Exalted Flamer of Tzeentch (gains the Champion Sub-Type) for +15 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Exalted Flamer of Tzeentch",
+       "points": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dmn-screamers-of-tzeentch",
+   "name": "Screamers of Tzeentch",
+   "lang": "en",
+   "role": "AR",
+   "points": 130,
+   "models": [
+    {
+     "name": "Screamer of Tzeentch",
+     "count": 3
+    }
+   ],
+   "extra": {
+    "model": "Screamer of Tzeentch",
+    "max": 6,
+    "points": 40
+   },
+   "profiles": [
+    {
+     "name": "Screamer of Tzeentch",
+     "stats": [
+      "12",
+      "4",
+      "2",
+      "5",
+      "4",
+      "3",
+      "5",
+      "2",
+      "7",
+      "6",
+      "8",
+      "6",
+      "4+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Razorspines"
+   ],
+   "rules": [
+    "Bulky (2)",
+    "Convocators",
+    "Fear (1)",
+    "Outflank",
+    "Vanguard (2)"
+   ],
+   "types": [
+    "Cavalry (Antigrav, Malefic)"
+   ],
+   "traits": [
+    "Traitor",
+    "Tzeentch"
+   ],
+   "army": "dmn",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  }
+ ],
+ "detachments": [
+  {
+   "id": "aetheric-incursion",
+   "name": "Ætheric Incursion",
+   "kind": "aux",
+   "army": "la",
+   "lang": "en",
+   "allegiance": "Renégat",
+   "requires": [
+    "Ésotériste",
+    "Sorcier de Prospero"
+   ],
+   "foreign": "dmn",
+   "foreignLegacyOk": true,
+   "onlyTrait": {
+    "EM": "Tzeentch",
+    "TR": "Tzeentch",
+    "AP": "Tzeentch",
+    "AR": "Tzeentch"
+   },
+   "slots": [
+    {
+     "role": "EM"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "AP"
+    },
+    {
+     "role": "AR"
+    }
+   ],
+   "note": "Opened by an Esoterist or a Thousand Sons Prosperine Sorcerer in a Command Slot (Traitor). Units with the Tzeentch Trait from the Daemons Army List only.",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "id": "rapturous-host",
+   "name": "Rapturous Host",
+   "kind": "aux",
+   "army": "la",
+   "lang": "en",
+   "allegiance": "Renégat",
+   "requires": "Ésotériste",
+   "foreign": "dmn",
+   "foreignLegacyOk": true,
+   "onlyTrait": {
+    "EM": "Slaanesh",
+    "TR": "Slaanesh",
+    "AL": "Slaanesh",
+    "AR": "Slaanesh"
+   },
+   "slots": [
+    {
+     "role": "EM"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "AL"
+    },
+    {
+     "role": "AR"
+    }
+   ],
+   "note": "Opened by an Esoterist in a Command Slot (Traitor). Units with the Slaanesh Trait from the Daemons Army List only.",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "id": "aetheric-incursion-tercio",
+   "name": "Ætheric Incursion Tercio",
+   "kind": "aux",
+   "army": "aux",
+   "lang": "en",
+   "allegiance": "Renégat",
+   "doctrine": "fateweaver",
+   "foreign": "dmn",
+   "foreignLegacyOk": true,
+   "onlyTrait": {
+    "EM": "Tzeentch",
+    "TR": "Tzeentch",
+    "AP": "Tzeentch",
+    "AR": "Tzeentch"
+   },
+   "slots": [
+    {
+     "role": "EM"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "AP"
+    },
+    {
+     "role": "AR"
+    }
+   ],
+   "note": "Fateweaver Cohort only. Units with the Tzeentch Trait from the Daemons Army List only.",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "id": "helot-tercio",
+   "name": "Helot Tercio",
+   "kind": "aux",
+   "army": "aux",
+   "lang": "en",
+   "allegiance": "Loyaliste",
+   "doctrine": "oblitum",
+   "foreign": "mil",
+   "foreignLegacyOk": true,
+   "noGrants": true,
+   "only": {
+    "EM": [
+     "Discipline Master Cadre"
+    ],
+    "TR": [
+     "Infantry Troop",
+     "Levy Troop"
+    ],
+    "AP": [
+     "Militia Medicae",
+     "Fire Support Troop"
+    ]
+   },
+   "slots": [
+    {
+     "role": "EM"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "TR"
+    },
+    {
+     "role": "AP"
+    }
+   ],
+   "note": "Oblitum Pattern Cohort: one Helot Tercio for each Veletaris Tercio, without using a Command Slot. Imperialis Militia Units, which replace the Imperialis Militia Trait with Solar Auxilia; Command Slots here unlock no Detachment.",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  }
+ ],
+ "rules": {
+  "Champion of the Dark Gods": {
+   "summary": "Must take the Challenger/Challenged role whenever eligible (Controlling Player picks if several); if it would gain the Disgraced Status, it is placed into Reserves instead.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Hedonists": {
+   "summary": "Start of the Controlling Player's Victory Sub-Phases: nominate 1 friendly Unit made only of Models with this rule; per Tactical Status (Pinned, Stunned, Suppressed, Routed) on non-Vehicle enemy Units within 18\" and LoS, it loses Vanguard (X) and gains Line (1), or adds +1 to its Line (X) (max Line (3)), until the end of that Sub-Phase.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Soporific Musk": {
+   "summary": "Before an Aftermath option is picked for enemy Units in a Combat involving a Model with this rule, the Controlling Player may demand a Willpower Check: pass = normal choice, fail = Hold mandatory (Routed Units: pass = Fall Back mandatory, fail = Hold).",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Exquisite Suffering": {
+   "summary": "+1 Combat Resolution Point for each Feel No Pain roll of 1 made by an enemy Model against a Wound from a Melee Attack by a Model with this rule.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Deflect": {
+   "summary": "Challenge only, with a Weapon with this rule selected: the Controlling Player may change one of the opponent's successful Hit Test results of 6 into a 1.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Convocators": {
+   "summary": "Start of each Victory Sub-Phase: nominate a friendly or enemy Unit and a Node (friendly Psyker with this rule, not yet a Node this Battle Turn, not Locked in Combat, no Tactical Status). Willpower Check: pass = the Unit loses Vanguard (X) and gains Line (1) (or +1 Line, max 3) and a new Node may be chosen; fail = Node suffers D3 wounds (only Invulnerable Saves) and the Unit takes -1 to Line (X) (min 0). Lasts until the end of the Sub-Phase.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Tides of Change": {
+   "summary": "At the start of each Player Turn in which its player is the Reactive Player, roll a D3: it sets the Base Reaction Allotment (plus the Bonus Reaction Points from the Battle Points Limit).",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Warpblaze": {
+   "summary": "When a Weapon with this rule inflicts an Unsaved Wound, the 1 wound becomes D3 wounds (caps such as Eternal Warrior (X) still apply).",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Warpdoom": {
+   "summary": "A Model reduced to 0 Wounds/Hull Points by this Weapon automatically explodes as per Explodes (X), then is removed as a casualty.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Infernal Mitosis": {
+   "summary": "Advanced Reaction (1 Reaction Point): when an enemy Shooting Attack (not only Disintegrator weapons) targets a Unit with a majority of Models with this rule, each Pink Horror removed as a casualty is replaced by 2 Blue Horrors placed in coherency, not within 1\" of enemies.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Malignity": {
+   "summary": "Before Hit Tests, Willpower Check (doubles = Perils of the Warp; fail = attack ends). Pass: choose a Ranged Weapon carried by the target Unit and use its FP, RS, AP, D and Special Rules (Blast/Template weapons: D6 FP instead, ignoring those rules).",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Insidious Corruption": {
+   "summary": "Traitor army, Unit in the Primary Detachment: any number of Praetor, Praetor with Jump Pack, Cataphractii Praetor, Tartaros Praetor or Saturnine Praetor may gain the Malefic Sub-Type for +20 Points per Model.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Psycho-Conditioned": {
+   "summary": "Negative Leadership modifiers never apply. A Unit with 1+ such Models chosen to score an Objective or declared as Reacting Unit must first pass a Willpower Check; on a fail it gains Stunned and neither scores nor reacts (other friendly Units may still score).",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Imperial Writ": {
+   "summary": "Models with this rule may be included in an Allied Detachment of a Legio Custodes Army and gain the Talons of the Emperor Trait; an Army holding them can never take a Legiones Auxilia Designation.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Disciples of Pain": {
+   "summary": "Sublime Cohort Tactica: Models gain Fast (1) and the Slaanesh Trait; Command Sub-Type Models also gain the Psyker Trait and the Enraptura discipline (no other discipline).",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Servants of the Empyrean": {
+   "summary": "Fateweaver Cohort Tactica: 6+ invulnerable save vs Psychic weapons and Perils of the Warp; Models gain the Traitor and Tzeentch Traits; Command Sub-Type Models also gain the Psyker Trait and Fateweaving (no other discipline).",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Alignment of Ruinous Powers": {
+   "summary": "Daemons army-list rule: Daemons of opposed patrons suffer infighting; if Daemons with other Traits are included, all Daemons suffer -2 to LD, CL, WP and IN. Tzeentch-compatible Ætheric Dominions: Infernal Tempest, Formless Distortion, Encroaching Ruin, Malevolent Artifice. Full text NOT found.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Blissful Pain": {
+   "summary": "Gambit: Once per Challenge: the Opposing Player gains Challenge Advantage without a Focus Roll; this Model gains +2 Attacks per successful Wound Test made by the Opposing Player in the Strike Step (until the end of that Strike Step).",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Master of Fates": {
+   "summary": "Gambit: In the Strike Step, this Model may make its Hit and Wound Tests using the Lord of Change's Weapon Skill, Strength and Weapon Profiles instead of its own.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Enraptura": {
+   "summary": "Psychic Discipline (Whisperer): Beguile (Curse): Any phase; target enemy Unit within 18\" and LoS of the Whisperer Focus makes a Resistance Check (no WP = 8): fail = it cannot declare Reactions triggered by Units containing Slaanesh-trait Models until end of the Player Turn; pass on a double = Focus suffers Perils.; Malignity (Psychic Weapon): 12\" Psychic weapon with the Malignity rule (borrows a ranged weapon of the target Unit).",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Fateweaving": {
+   "summary": "Psychic Discipline (Fateweaver): Metamorphise (Curse): Shooting Phase; enemy non-Vehicle Unit within 15\" and LoS; Resistance Check modified by the WP difference; fail = D6: 1 Pinned, 2-3 Stunned, 4-6 Suppressed.; Phasewarp (Curse): Shooting Phase; target a Medium/Heavy Area Terrain zone ≤10\" in every dimension (else a point in such terrain); Manifestation Check: success = that zone (or Area Terrain within 5\" of the point) no longer blocks LoS until the end of the opponent's Shooting Phase. Also grants the Warpshield Psychic Reaction.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Totem of Dominion": {
+   "summary": "Wargear for one Model of the Unit (see Daemons of the Ruinstorm).",
+   "ref": "Legacies – Daemons of the Ruinstorm (EN)"
+  }
+ },
+ "weapons": [
+  {
+   "name": "Razorclaws",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "+1",
+    "S",
+    "3",
+    "1",
+    "Rending (6+), Breaching (6+), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Great razorclaws",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "+1",
+    "S",
+    "3",
+    "2",
+    "Rending (6+), Breaching (6+), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Ripclaws",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "+2",
+    "S",
+    "3",
+    "1",
+    "Rending (6+), Breaching (6+), Force (D), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Tormentor blade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "+1",
+    "A",
+    "S",
+    "2",
+    "2",
+    "Duellist's Edge (1), Critical Hit (6+), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Tormentor greatblade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "-2",
+    "A",
+    "+2",
+    "2",
+    "2",
+    "Critical Hit (5+), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Shimmerblade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "S",
+    "2",
+    "2",
+    "Critical Hit (5+), Force (S), Phage (WP)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Shimmerspear and shield",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "+1",
+    "-1",
+    "S",
+    "2",
+    "2",
+    "Impact (I), Critical Hit (6+), Force (S), Phage (WP), Deflect",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Changeblade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "S",
+    "2",
+    "2",
+    "Duellist's Edge (1), Critical Hit (6+)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Great changeblade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "-2",
+    "A",
+    "+2",
+    "2",
+    "2",
+    "Critical Hit (5+)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Staff of Tzeentch",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "S",
+    "2",
+    "2",
+    "Reaping Blow (3), Force (S), Critical Hit (6+)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Baleful glare",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "Template",
+    "1",
+    "8",
+    "4",
+    "1",
+    "Breaching (4+), Force (FP), Warpblaze",
+    "Assault, Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Ætherblade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "+2",
+    "S",
+    "3",
+    "1",
+    "Breaching (5+), Force (D)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Staff of change",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "-3",
+    "A",
+    "+3",
+    "2",
+    "1",
+    "Warpdoom",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Coruscating grasp",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "S",
+    "-",
+    "1",
+    "Rending (6+), Shred (6+)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Warpfire",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "15",
+    "1",
+    "5",
+    "5",
+    "1",
+    "Deflagrate (3), Heavy (FP)",
+    "Immaterial, Assault"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Changefire",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "Template",
+    "1",
+    "5",
+    "5",
+    "1",
+    "Panic (1), Heavy (FP)",
+    "Assault, Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Razorspines",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "S",
+    "-",
+    "1",
+    "Impact (S), Breaching (6+)",
+    "Immaterial"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Malignity",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "12",
+    "*",
+    "*",
+    "*",
+    "*",
+    "Malignity",
+    "Psychic"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  }
+ ]
+}

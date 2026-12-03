@@ -16143,7 +16143,34 @@
   }
  ],
  "equipmentLists": {},
- "detachments": [],
+ "detachments": [
+  {
+   "id": "dreadnought-talon",
+   "name": "Dreadnought Talon",
+   "kind": "aux",
+   "requires": "Mortificator",
+   "only": {
+    "EG": [
+     "Dreadnought Contemptor"
+    ]
+   },
+   "note": "Opened by a Mortificator or Mortificator in Terminator Armour in a Command slot. War-Engine slots: Contemptor Dreadnought Units only.",
+   "slots": [
+    {
+     "role": "EG"
+    },
+    {
+     "role": "EG"
+    },
+    {
+     "role": "EG"
+    }
+   ],
+   "lang": "en",
+   "source": "Legacies of the Age of Darkness v1.1 (EN)",
+   "ref": "Legacies of the Age of Darkness v1.1 (EN) p. 57"
+  }
+ ],
  "rules": {},
  "legacyListItems": [
   {

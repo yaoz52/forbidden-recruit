@@ -438,10 +438,11 @@
    "allegiance": "Renégat",
    "only": {
     "AL": [
+     "Ruinstorm Daemon Brutes",
      "Brutes Démoniaques de la Tempête de la Ruine"
     ]
    },
-   "note": "Cases réservées aux Brutes Démoniaques (liste des Démons de la Tempête de la Ruine, pas encore dans la base).",
+   "note": "cases AL : Brutes Démoniaques de la Tempête de la Ruine",
    "slots": [
     {
      "role": "AL"
@@ -452,7 +453,9 @@
     {
      "role": "AL"
     }
-   ]
+   ],
+   "foreign": "dmn",
+   "foreignLegacyOk": true
   },
   {
    "id": "ironwing",
@@ -9051,6 +9054,13 @@
      ],
      "unique": true
     }
+   ],
+   "upgrades": [
+    {
+     "name": "Décurion Magna",
+     "points": 60,
+     "note": "Réseau de commandement Incursor : Riposte et Contre-charge contre n'importe quelle Unité ; Autoréparation (4+) tant que Neutralisé ou Sonné"
+    }
    ]
   },
   {
@@ -9131,6 +9141,13 @@
       }
      ],
      "unique": true
+    }
+   ],
+   "upgrades": [
+    {
+     "name": "Décurion Magna",
+     "points": 60,
+     "note": "Réseau de commandement Incursor : Riposte et Contre-charge contre n'importe quelle Unité ; Autoréparation (4+) tant que Neutralisé ou Sonné"
     }
    ]
   },
@@ -9656,7 +9673,7 @@
       "Bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its bolter exchanged for one item from the Legion Combi-weapons list.",
@@ -9666,7 +9683,7 @@
       "Bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Deathwing Companion in this Unit may have one vexilla selected for it for +10 Points.",
@@ -9681,7 +9698,7 @@
       "Compagnon de la Deathwing"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -9802,7 +9819,7 @@
       "Interemptor"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Up to two Interemptors in this Unit may each have one item from the Legion Equipment list selected for them.",
@@ -9812,7 +9829,7 @@
       "Interemptor"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Interemptor Praefectus in this Unit may have any of the following selected for it:",
@@ -9832,7 +9849,7 @@
       "Préfet Interemptor"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -9931,7 +9948,7 @@
       "Espadon terranique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -10316,7 +10333,7 @@
       "Épée énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Keshig Rider in this Unit may have one vexilla selected for it for +10 Points.",
@@ -10331,7 +10348,7 @@
       "Cavalier de la Keshig"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -10416,7 +10433,7 @@
       "Vouge énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit which has had its power glaive exchanged for one combi-bolter and one power weapon, or combi-bolter and power fist, may have its combi-bolter exchanged for one volkite charger for Free or for one item from the Legion Combi-weapons list.",
@@ -10435,7 +10452,7 @@
       "Combi-bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Model in this Unit may have one vexilla selected for it for +10 Points.",
@@ -10447,7 +10464,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have one grenade harness selected for it for +5 Points.",
@@ -10459,7 +10476,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -10836,7 +10853,7 @@
       "Hache de givre"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its combi-bolter exchanged for one item from the Legion Combi-weapons list or for one of the following:",
@@ -10864,7 +10881,7 @@
       "Combi-bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Thegn in this Unit may have its frost axe exchanged for one great frost blade for +5 Points.",
@@ -10882,7 +10899,7 @@
       "Thegn"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Thegn in this Unit may have one grenade harness selected for it for +5 Points.",
@@ -10897,7 +10914,7 @@
       "Thegn"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Varagyr in this Unit may have one vexilla selected for it for +10 Points.",
@@ -10912,7 +10929,7 @@
       "Varagyr"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -10987,7 +11004,7 @@
       "Hache énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "For every five Models in this Unit, one Deathsworn in this Unit may have its power axe exchanged for one of the following:",
@@ -11008,7 +11025,7 @@
       "Hache énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Every Model in this Unit may have melta bombs selected for it for +5 Points per Model.",
@@ -11021,7 +11038,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Every Model in this Unit may have rad grenades selected for it for +5 Points per Model.",
@@ -11034,7 +11051,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -11974,7 +11991,7 @@
       "Gardien du Phalanx"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -12367,7 +12384,7 @@
       "Paladin Écarlate"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Crimson Exemplar in this Unit may have one grenade harness selected for it for +5 Points.",
@@ -12382,7 +12399,7 @@
       "Exemple Écarlate"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -12517,7 +12534,7 @@
       "Lance énergétique Étoile Filante"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -12643,7 +12660,7 @@
       "Deux serpentines volkites"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Arch-Erelim in this Unit may have one of its volkite serpentas exchanged for one item from the Legion Sergeant Melee Weapons list.",
@@ -12653,7 +12670,7 @@
       "Archi-Erelim"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Arch-Erelim in this Unit may have one of its volkite serpentas exchanged for one plasma pistol for Free.",
@@ -12668,7 +12685,7 @@
       "Archi-Erelim"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -13066,7 +13083,7 @@
       "Terminator Gorgone"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Gorgon Terminator in this Unit may have its artificer power axe and combi-bolter exchanged for one pair of lightning claws for +10 Points per Model.",
@@ -13085,7 +13102,7 @@
       "Terminator Gorgone"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its combi-bolter exchanged for one item from the Legion Combi-weapons list.",
@@ -13095,7 +13112,7 @@
       "Combi-bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "For every three Models in this Unit, one Gorgon Terminator in this Unit may have its combi-bolter exchanged for one of the following:",
@@ -13131,7 +13148,7 @@
       "Terminator Gorgone"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Gorgon Terminator in this Unit may have one vexilla selected for it for +10 Points.",
@@ -13146,7 +13163,7 @@
       "Terminator Gorgone"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -13311,7 +13328,7 @@
       "Bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -13457,7 +13474,7 @@
       "Hache légatine"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -13616,7 +13633,7 @@
       "Prétorien"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -13780,7 +13797,7 @@
       "Marteau Thunder forgé"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its Drakenscale exchanged for one combi-bolter for Free or for one item from the Legion Combi-weapons list. Any Model that has its Drakenscale exchanged for any Wargear option loses the Shield Trait.",
@@ -13796,7 +13813,7 @@
       "Écaille de Drac"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "One Firedrake in this Unit may have its Drakenscale exchanged for one forge-crafted heavy flamer for +10 Points. Any Model that has its Drakenscale exchanged for any Wargear option loses the Shield Trait.",
@@ -13814,7 +13831,7 @@
       "Pyrodrac"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -14148,7 +14165,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its Nemesis bolter exchanged for one item from the Legion Combi-weapons list.",
@@ -14158,7 +14175,7 @@
       "Bolter Némésis"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "For every three Models in this Unit, one Model in this Unit may have its Nemesis bolter exchanged for one of the following:",
@@ -14195,7 +14212,7 @@
       "Bolter Némésis"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Mor Deythan Shade in this Unit may have melta bombs selected for it for +5 Points.",
@@ -14210,7 +14227,7 @@
       "Ombre Mor Deythan"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Astartes (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -14532,7 +14549,8 @@
    ],
    "traits": [
     "[Allégeance]",
-    "[Legiones Astartes]"
+    "[Legiones Astartes]",
+    "Écran de Fumée"
    ],
    "options": [
     {

@@ -311,5 +311,55 @@
    }
   }
  ],
- "detachments": []
+ "detachments": [],
+ "weapons": [
+  {
+   "name": "Arquebuse à bolts Adrastus - Salve de bolts (Principale)",
+   "kind": "tir",
+   "heads": [
+    "P",
+    "PF",
+    "FT",
+    "PA",
+    "D",
+    "Règles Spéciales",
+    "Traits"
+   ],
+   "values": [
+    "36",
+    "2",
+    "6",
+    "4",
+    "2",
+    "Lourde (PF), Combi",
+    "Bolts"
+   ],
+   "lang": "fr",
+   "source": "Héritages – Legio Custodes v1.0 (FR) p. 5"
+  },
+  {
+   "name": "Arquebuse à bolts Adrastus - Faisceau adrathique (Secondaire)",
+   "kind": "tir",
+   "heads": [
+    "P",
+    "PF",
+    "FT",
+    "PA",
+    "D",
+    "Règles Spéciales",
+    "Traits"
+   ],
+   "values": [
+    "24",
+    "1",
+    "6",
+    "2",
+    "2",
+    "Vulnérante (6+), Limitée (1), Combi",
+    "Désintégrateur"
+   ],
+   "lang": "fr",
+   "source": "Héritages – Legio Custodes v1.0 (FR) p. 5"
+  }
+ ]
 }

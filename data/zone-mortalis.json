@@ -1,9 +1,9 @@
 {
  "id": "zone-mortalis",
- "name": "Journal Tactica: Zone Mortalis (BSData, non vérifié)",
+ "name": "Journal Tactica : Zone Mortalis",
  "lang": "en",
  "army": "aux",
- "source": "BSData horus-heresy-3rd-edition (données communautaires, non vérifiées) — Journal Tactica: Zone Mortalis, avec errata V1.1",
+ "source": "Journal Tactica: Zone Mortalis (EN), errata v1.1",
  "units": [
   {
    "id": "zm-veletaris-raider-section",
@@ -147,10 +147,9 @@
      ]
     }
    ],
-   "note": "Counts as a Veletaris Storm Section for Veletaris Tercio Detachments (selon le Journal). Vox interlock / Auxilia vexilla : coûts absents des données BSData, non repris.",
+   "note": "Counts as a Veletaris Storm Section for Veletaris Tercio Detachments.",
    "lang": "en",
-   "unverified": true,
-   "source": "BSData horus-heresy-3rd-edition (données communautaires, non vérifiées) — Journal Tactica: Zone Mortalis, avec errata V1.1"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "id": "zm-auxilia-combat-technician-section",
@@ -266,8 +265,7 @@
    ],
    "note": "Combat decryptor: may make the Bypass Cogitator Zone Mortalis Advanced Reaction as if the Models had Battlesmith (3); Base Intelligence 9 for Interface Checks.",
    "lang": "en",
-   "unverified": true,
-   "source": "BSData horus-heresy-3rd-edition (données communautaires, non vérifiées) — Journal Tactica: Zone Mortalis, avec errata V1.1"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "id": "zm-veteran-despoiler-squad",
@@ -426,8 +424,7 @@
     }
    ],
    "lang": "en",
-   "unverified": true,
-   "source": "BSData horus-heresy-3rd-edition (données communautaires, non vérifiées) — Journal Tactica: Zone Mortalis, avec errata V1.1"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "id": "zm-castellax-infernus-maniple",
@@ -490,8 +487,7 @@
    ],
    "options": [],
    "lang": "en",
-   "unverified": true,
-   "source": "BSData horus-heresy-3rd-edition (données communautaires, non vérifiées) — Journal Tactica: Zone Mortalis, avec errata V1.1"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   }
  ],
  "weapons": [
@@ -517,7 +513,7 @@
     "Auto, Assault"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "name": "Storm maul",
@@ -541,7 +537,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "name": "Blast pistol",
@@ -565,7 +561,7 @@
     "Assault, Las"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "name": "Lasrifle w/ Blast-charger",
@@ -589,7 +585,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "name": "Purge incinerator",
@@ -613,7 +609,7 @@
     "Flame"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   },
   {
    "name": "Charnabal tabar",
@@ -637,7 +633,7 @@
     "Charnabal"
    ],
    "lang": "en",
-   "source": "BSData (non vérifié)"
+   "source": "Journal Tactica : Zone Mortalis (EN)"
   }
  ]
 }

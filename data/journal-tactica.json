@@ -3,7 +3,7 @@
  "name": "Publications récentes (EN)",
  "lang": "en",
  "army": "la",
- "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN) — relevé Wahapedia, 24 nov. 2026",
+ "source": "Journal Tactica (EN) : The Isstvan V Dropsite Massacre – Part One, The Forges of Saturn, The Battle of Tallarn – Part One, Mailed Fist ; Liber Astartes, Liber Hereticus",
  "units": [
   {
    "id": "master-of-descent",
@@ -59,7 +59,7 @@
     "[Legiones Astartes]"
    ],
    "army": "la",
-   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)",
    "options": [
     {
      "text": "This Model may have its bolt pistol and/or chainsword each exchanged for one item from the Legion Officer Wargear list.",
@@ -91,7 +91,7 @@
    "name": "Chapter Master Raldoron",
    "role": "QG",
    "points": 180,
-   "source": "Liber Astartes (EN) — relevé Wahapedia, 24 nov. 2026 (absent de nos données FR)",
+   "source": "Liber Astartes (EN)",
    "models": [
     {
      "name": "Raldoron",
@@ -146,7 +146,7 @@
    "name": "Centurion in Saturnine Terminator Armour",
    "role": "EM",
    "points": 150,
-   "source": "Journal Tactica : The Forges of Saturn (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Forges of Saturn (EN)",
    "models": [
     {
      "name": "Saturnine Centurion",
@@ -252,7 +252,7 @@
    "name": "Augur Command and Control Squad",
    "role": "SU",
    "points": 80,
-   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)",
    "models": [
     {
      "name": "Command and Control Legionary",
@@ -316,7 +316,7 @@
    "name": "Saturnine Terminator Command Squad",
    "role": "SU",
    "points": 160,
-   "source": "Journal Tactica : The Forges of Saturn (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Forges of Saturn (EN)",
    "models": [
     {
      "name": "Saturnine Chosen Champion",
@@ -453,7 +453,7 @@
    "name": "Phaeretus Anointed Conclave",
    "role": "EL",
    "points": 240,
-   "source": "Liber Astartes (EN) — relevé Wahapedia, 24 nov. 2026 (absent de nos données FR)",
+   "source": "Journal Tactica : The Forges of Saturn (EN)",
    "models": [
     {
      "name": "Phaetus Disciple",
@@ -584,7 +584,7 @@
    "name": "Hyperios Missile Tank",
    "role": "BL",
    "points": 120,
-   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)",
    "models": [
     {
      "name": "Hyperios",
@@ -649,6 +649,202 @@
      "unique": true
     }
    ]
+  },
+  {
+   "id": "aux-dracosan-command-tank",
+   "name": "Dracosan Command Tank",
+   "role": "QG",
+   "points": 200,
+   "page": 30,
+   "models": [
+    {
+     "name": "Command Dracosan",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Command Dracosan",
+     "stats": [
+      "12",
+      "4",
+      "13",
+      "13",
+      "11",
+      "9",
+      "-"
+     ],
+     "vehicle": true
+    }
+   ],
+   "wargear": [
+    "Hull (Front) Mounted twin lascannon"
+   ],
+   "rules": [
+    "Command Vehicle (9)",
+    "Tank Commander (2)",
+    "Auto-repair (4+)",
+    "Armoured Warfare"
+   ],
+   "types": [
+    "Vehicle"
+   ],
+   "traits": [
+    "[Allegiance]",
+    "Solar Auxilia",
+    "Smokescreen"
+   ],
+   "options": [
+    {
+     "text": "Exchange twin lascannon",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Hull (Front) Mounted demolisher cannon",
+       "points": 35
+      }
+     ],
+     "replaces": [
+      "Hull (Front) Mounted twin lascannon"
+     ]
+    },
+    {
+     "text": "Pintle weapon",
+     "max": 1,
+     "list": "Auxilia Pintle Weapons"
+    },
+    {
+     "text": "Hull (Front) Mounted hunter-killer missiles, up to two",
+     "max": 2,
+     "choices": [
+      {
+       "name": "Hull (Front) Mounted hunter-killer missile",
+       "points": 5
+      }
+     ]
+    },
+    {
+     "text": "Any of the following (one of each)",
+     "max": 4,
+     "choices": [
+      {
+       "name": "Hunter-killer missile",
+       "points": 5
+      },
+      {
+       "name": "Searchlights",
+       "points": 5
+      },
+      {
+       "name": "Dozer blade",
+       "points": 5
+      },
+      {
+       "name": "Flare shield",
+       "points": 20
+      }
+     ],
+     "unique": true,
+     "note": "Hunter-killer missiles: up to two in total with the option above (book p.39) — the first choice of this option duplicates it."
+    }
+   ],
+   "lang": "en",
+   "army": "aux",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "id": "spartan-prometheus-command-tank",
+   "name": "Spartan Prometheus Command Tank",
+   "role": "QG",
+   "points": 420,
+   "page": 84,
+   "models": [
+    {
+     "name": "Prometheus Command Tank",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Prometheus Command Tank",
+     "stats": [
+      "10",
+      "5",
+      "14",
+      "14",
+      "14",
+      "12",
+      "8"
+     ],
+     "vehicle": true
+    }
+   ],
+   "wargear": [
+    "Two Sponson Mounted Gravis heavy bolter batteries",
+    "Hull (Front) Mounted twin heavy bolter"
+   ],
+   "rules": [
+    "Command Transport",
+    "Command Vehicle (9)",
+    "Tank Commander (2)",
+    "Assault Vehicle",
+    "Auto-repair (4+)"
+   ],
+   "types": [
+    "Vehicle (Transport)"
+   ],
+   "traits": [
+    "[Allegiance]",
+    "[Legiones Astartes]",
+    "Smokescreen"
+   ],
+   "options": [
+    {
+     "text": "This Model may have its Hull (Front) Mounted twin heavy bolter exchanged for one Hull (Front) Mounted twin heavy flamer for Free or one Hull (Front) Mounted twin lascannon for +10 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Hull (Front) Mounted twin heavy flamer",
+       "points": 0
+      },
+      {
+       "name": "Hull (Front) Mounted twin lascannon",
+       "points": 10
+      }
+     ],
+     "replaces": [
+      "Hull (Front) Mounted twin heavy bolter"
+     ]
+    },
+    {
+     "text": "This Model may have one item from the Legion Pintle Weapons list.",
+     "max": 1,
+     "list": "Armes sur Pivot de Légion",
+     "exclusive": "pivot"
+    },
+    {
+     "text": "This Model may have any of the following (one of each).",
+     "max": 3,
+     "unique": true,
+     "choices": [
+      {
+       "name": "Hull (Front) Mounted hunter-killer missile",
+       "points": 5
+      },
+      {
+       "name": "Searchlights",
+       "points": 5
+      },
+      {
+       "name": "Augury scanner",
+       "points": 5
+      }
+     ]
+    }
+   ],
+   "lang": "en",
+   "army": "la",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
   }
  ],
  "detachments": [
@@ -682,7 +878,7 @@
      "prime": true
     }
    ],
-   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN) — relevé Wahapedia, 24 nov. 2026"
+   "source": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)"
   },
   {
    "id": "linebreaker-echelon",
@@ -690,7 +886,7 @@
    "kind": "apex",
    "army": "la",
    "lang": "en",
-   "source": "Journal Tactica : The Forges of Saturn (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Forges of Saturn (EN)",
    "nameWord": {
     "roles": [
      "SU",
@@ -725,7 +921,7 @@
    "kind": "aux",
    "army": "la",
    "lang": "en",
-   "source": "Journal Tactica : The Forges of Saturn (EN) — relevé Wahapedia, 24 nov. 2026",
+   "source": "Journal Tactica : The Forges of Saturn (EN)",
    "requires": "Maître des Signaux",
    "only": {
     "AP": [
@@ -753,12 +949,134 @@
      "role": "RE"
     }
    ]
+  },
+  {
+   "id": "cohorts-vagus",
+   "name": "Cohorts Vagus",
+   "kind": "aux",
+   "lang": "en",
+   "foreign": "mech",
+   "foreignAlt": [
+    "mech"
+   ],
+   "only": {
+    "AL": [
+     "Manipule Castellax Destructor"
+    ],
+    "EG": [
+     "Manipule de Siège Thanatar"
+    ],
+    "AP": [
+     "Manipule de Combat Castellax"
+    ],
+    "AR": [
+     "Escadron de Stratos Vultarax"
+    ],
+    "RE": [
+     "Manipule d'Attaque Vorax"
+    ],
+    "EL": [
+     "Manipule de Combat Domitar"
+    ]
+   },
+   "slots": [
+    {
+     "role": "AL",
+     "prime": true
+    },
+    {
+     "role": "AL",
+     "prime": true
+    },
+    {
+     "role": "AL",
+     "prime": true
+    },
+    {
+     "role": "EG",
+     "prime": true
+    },
+    {
+     "role": "AP",
+     "prime": true
+    },
+    {
+     "role": "AP",
+     "prime": true
+    },
+    {
+     "role": "AP",
+     "prime": true
+    },
+    {
+     "role": "AR",
+     "prime": true
+    },
+    {
+     "role": "RE",
+     "prime": true
+    },
+    {
+     "role": "RE",
+     "prime": true
+    },
+    {
+     "role": "RE",
+     "prime": true
+    },
+    {
+     "role": "EL",
+     "prime": true
+    }
+   ],
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)",
+   "note": "Itinerant Cohorts: Automata Units only; every Unit gains Expendable (1). Every Prime Advantage selected in this Detachment must be the same one, chosen from the Cohorts Vagus list."
+  },
+  {
+   "id": "leviathan-armoured-fist",
+   "name": "Leviathan Armoured Fist",
+   "kind": "apex",
+   "army": "la",
+   "lang": "en",
+   "source": "Journal Tactica: Mailed Fist (EN)",
+   "slots": [
+    {
+     "role": "SB"
+    },
+    {
+     "role": "SB"
+    },
+    {
+     "role": "SB"
+    }
+   ],
+   "note": "Leviathan missions, Attacker only. These three Lord of War choices do not count toward the usual Lord of War allowance."
+  },
+  {
+   "id": "leviathan-bastion-of-fire",
+   "name": "Leviathan Bastion of Fire",
+   "kind": "apex",
+   "army": "la",
+   "lang": "en",
+   "source": "Journal Tactica: Mailed Fist (EN)",
+   "slots": [
+    {
+     "role": "AP"
+    },
+    {
+     "role": "AP"
+    },
+    {
+     "role": "AP"
+    }
+   ],
+   "note": "Leviathan missions, Defender only."
   }
  ],
  "rules": {
   "Master of Descent": {
-   "summary": "Can arrive by Deep Strike in the first Battle Turn if every Model in its Unit has the Infantry Type and Antigrav Sub-Type. Only one Unit per Army can use this in the same Battle Turn.",
-   "ref": "Journal Tactica (EN)"
+   "summary": "Can arrive by Deep Strike in the first Battle Turn with a Unit made only of Infantry Models with the Antigrav Sub-Type and the same Faction Trait. Only one Unit per Army can use this in the same Battle Turn.",
+   "ref": "Journal Tactica: The Isstvan V Dropsite Massacre – Part One (EN)"
   },
   "Tip of the Spear": {
    "summary": "An Army whose Primary Detachment includes this Model may select one Planetfall Speartip Auxiliary Detachment (once per Army).",
@@ -770,39 +1088,75 @@
   },
   "Archein of Wisdom": {
    "summary": "Gambit (Raldoron, in a Challenge): adds to his Focus Roll a bonus equal to the successful Hit Tests made against him earlier in the Challenge.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Liber Astartes (EN)"
   },
   "Battlefield Coordinators": {
    "summary": "Once per Turn, if this Unit is within 18\" of a friendly Unit making a Reaction, it can make an Intelligence Check to reduce that Reaction's cost.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)"
   },
   "Aflame (X)": {
    "summary": "If a Melee Attack with this rule wounds a Unit, it is 'aflame' until the end of the Phase: X is applied as an additional negative modifier to its Leadership Checks for that Combat.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Occulix Targeting Auspex": {
    "summary": "If the Model's Unit remained Stationary in the preceding Movement Phase, it gains Firing Protocols (2) when making a Shooting Attack.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Thermal diffraction field": {
    "summary": "Hits from Las, Plasma, Melta and Flame Weapons suffer -1 Strength against this Model; Breaching on its own Overload Misfire hits only applies on a 6+.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Saturnine Teleport Synchroniser": {
    "summary": "In Reserves, the Model gains Deep Strike if its Unit has been joined by a Model with a Saturnine teleportation transponder.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Warpfire Mantle": {
    "summary": "After the Attacks Sub-Phase of a Shooting Phase, if Models with warpfire mantles passed an Armour or Invulnerable Save against Shooting, nearby Units within 8\" can suffer wounds.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Saturnine teleportation transponder": {
    "summary": "The Model has Deep Strike; while it has joined a Saturnine Terminator Squad in Reserves, the Saturnine Terminators in that Unit also gain Deep Strike.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Forges of Saturn (EN)"
   },
   "Smokescreen": {
    "summary": "Trait: allows the Smokescreen Advanced Reaction (1 Reaction point) to gain Shrouded Damage Mitigation Rolls against a Shooting Attack.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)"
+  },
+  "Tank Commander (X)": {
+   "summary": "If this Model fills a High Command or Command Slot, the Controlling Player may select X Auxiliary Detachments instead of the usual choice; those Detachments may only contain Armour Slots (Solar Auxilia may also take Armour Tercios).",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  "Command Vehicle (X)": {
+   "summary": "Once per Turn, another friendly Unit that includes a Model with a vox interlock, command vox or nuncio-vox may use X in place of its Leadership or Cool for a Check.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  "Command Transport": {
+   "summary": "This Model may only carry Units that include at least one Model with the Command Sub-Type.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  "Subterranean": {
+   "summary": "Cover Saves and Shrouded Damage Mitigation cannot be used against this weapon; hits on Vehicles always use Side Armour; Flyers cannot be targeted; against multi-level terrain only Models on the lowest level can be hit.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  "Cortex Corruption": {
+   "summary": "No other Model may join a Unit with this rule; Cybertheurgic Rites targeting friendly Models cannot target it.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  "Breacher charges": {
+   "summary": "Wargear (+10 Points per Model) for Legiones Astartes Command or Sergeant Models with a boarding shield: a Strength 10 attack that only affects Fortifications and terrain features such as Doorways.",
+   "ref": "Journal Tactica: Zone Mortalis (EN)"
+  },
+  "Osiraean": {
+   "summary": "Thousand Sons Prosperine Arcana (+10 Points per Unit, instead of another Arcana). Only for Praetor in Saturnine Terminator Armour, Centurion in Saturnine Terminator Armour, Saturnine Terminator Command Squad, Saturnine Terminator Squad, or any Unit entirely of Walker-Type Models with the Thousand Sons Trait. Every Model gains the 'Osiraean' Trait and the Psychometry and Machine Empathy Psychic Powers.",
+   "ref": "Journal Tactica: The Forges of Saturn (EN)"
+  },
+  "Psychometry": {
+   "summary": "Psychic Power (Blessing), Shooting Phase, start of Step 3 of a Shooting Attack by a Unit with an Osiraean Model (Focus). On a successful Manifestation Check, Overload (X) on the Unit's Weapons is reduced by 1 until the end of that Shooting Attack; if X would be 0, Overload cannot take effect.",
+   "ref": "Journal Tactica: The Forges of Saturn (EN)"
+  },
+  "Machine Empathy": {
+   "summary": "Psychic Power (Blessing), Start Phase (Effects Sub-Phase). On a successful Manifestation Check, one Model in the Focus's Unit regains 1 Wound (cannot exceed its base Wounds; cannot return a removed Model).",
+   "ref": "Journal Tactica: The Forges of Saturn (EN)"
   }
  },
  "weapons": [
@@ -828,7 +1182,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Saturnine concussion hammer",
@@ -852,7 +1206,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Saturnine disruption fist",
@@ -876,7 +1230,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Plasma blaster - Sustained fire",
@@ -900,7 +1254,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN) ; Legacies of the Age of Darkness v1.1 (EN)"
   },
   {
    "name": "Plasma blaster - Maximal fire",
@@ -924,7 +1278,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN) ; Legacies of the Age of Darkness v1.1 (EN)"
   },
   {
    "name": "Plasma bombard - Sustained fire",
@@ -948,7 +1302,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Plasma bombard - Maximal fire",
@@ -972,7 +1326,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Twin heavy disintegrator",
@@ -996,7 +1350,7 @@
     "Disintegrator"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Particle shredder",
@@ -1020,7 +1374,7 @@
     "Assault, Particle"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "Paired Saturnine disruption fists",
@@ -1044,7 +1398,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Journal Tactica : The Forges of Saturn (EN)"
   },
   {
    "name": "The Encarmine Warblade",
@@ -1068,7 +1422,103 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Wahapedia (EN), 24 nov. 2026"
+   "source": "Liber Astartes (EN)"
+  },
+  {
+   "name": "Mole mortar",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "36",
+    "2",
+    "7",
+    "3",
+    "2",
+    "Heavy (D), Barrage (0), Armourbane, Pinning (1), Subterranean",
+    "Barrage"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "name": "Charonite blade",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "5",
+    "3",
+    "1",
+    "Breaching (6+), Reaping Blow (2)",
+    "Power"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "name": "Charonite shredder",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "A",
+    "6",
+    "4",
+    "2",
+    "Shred (4+), Rending (4+)",
+    "Power"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "name": "Charonite crusher",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "-1",
+    "-2",
+    "10",
+    "2",
+    "2",
+    "Armourbane, Armour-breaker (4+)",
+    "Power"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
   }
  ]
 }

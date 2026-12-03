@@ -257,7 +257,8 @@
      "role": "EL"
     }
    ],
-   "allegiance": "Renégat"
+   "allegiance": "Renégat",
+   "onlyAdv": "croyants"
   },
   {
    "id": "leviathal",
@@ -745,7 +746,7 @@
       "Champion Phénix"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -886,7 +887,7 @@
       "Lame palatine"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -990,7 +991,7 @@
       "Orchestrateur"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -1179,7 +1180,7 @@
       "Maître de Siège"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its combi-bolter and power fist exchanged for one pair of lightning claws for +10 Points per Model.",
@@ -1195,7 +1196,7 @@
       "Gantelet énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its power fist exchanged for one chainfist for Free.",
@@ -1210,7 +1211,7 @@
       "Gantelet énergétique"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -1624,7 +1625,7 @@
       "Épée tronçonneuse"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -1739,7 +1740,7 @@
       "Épée tronçonneuse"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its bolt pistol and chainsword exchanged for one pair of lightning claws for +10 Points per Model.",
@@ -1755,7 +1756,7 @@
       "Épée tronçonneuse"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "For every five Models in this Unit, one Night Raptor in this Unit may have its bolt pistol exchanged for one of the following:",
@@ -1791,7 +1792,7 @@
       "Rapace Nocturne"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -2143,7 +2144,7 @@
       "Haches énergétiques de Boucher"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "Any Model in this Unit may have its butcher power axes exchanged for one pair of lightning claws for +10 Points per Model.",
@@ -2158,7 +2159,7 @@
       "Haches énergétiques de Boucher"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "If the Devoured in this Unit has had its butcher power axes exchanged for a combi-bolter and power axe, it may have its combi-bolter exchanged for one item from the Legion Combi-weapons list.",
@@ -2174,7 +2175,7 @@
       "Dévoré"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "If the Devoured in this Unit has had its butcher power axes exchanged for a combi-bolter and power axe, it may have its combi-bolter and/or power axe exchanged for one of the following:",
@@ -2209,7 +2210,7 @@
       "Dévoré"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Devoured in this Unit may have one grenade harness selected for it for +5 Points.",
@@ -2224,7 +2225,7 @@
       "Dévoré"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -2344,7 +2345,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Rampager Champion in this Unit may have its bolt pistol exchanged for one plasma pistol for +5 Points.",
@@ -2365,7 +2366,7 @@
       "Champion Saccageur"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -2557,7 +2558,7 @@
       }
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -2704,7 +2705,7 @@
       "Chimiarque"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -3138,7 +3139,7 @@
       "Initiateur Sekhmet"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -3254,7 +3255,7 @@
       "Pistolet bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -3500,7 +3501,7 @@
       "Canon à bolts Gravis"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "This Model may have its combi-bolter exchanged for one æther-fire blaster for +10 Points.",
@@ -3518,7 +3519,7 @@
       "Combi-bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -4333,7 +4334,7 @@
       "Hache tronçonneuse"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Reaver Chieftain may have melta bombs selected for it for +10 Points.",
@@ -4348,7 +4349,7 @@
       "Chef Ravageur"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -4745,7 +4746,7 @@
       "Bolter"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "For every five Models in this Unit, one Model in this Unit may have its tainted talons exchanged for one of the following:",
@@ -4766,7 +4767,7 @@
       "Serres souillées"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -4848,7 +4849,7 @@
       "Canon à feu Warp"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -5179,7 +5180,7 @@
       "Combi-bolter Banestrike"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     },
     {
      "text": "The Headhunter Prime in this Unit may have its bolt pistol exchanged for one inferno pistol for +10 Points.",
@@ -5197,7 +5198,7 @@
       "Primat Chasseur de Têtes"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },
@@ -5621,7 +5622,7 @@
       "Iconoclaste"
      ],
      "lang": "en",
-     "src": "Wahapedia (EN, version à jour) — absent du livre FR"
+     "src": "Liber Hereticus (édition anglaise à jour) — absent du livre français"
     }
    ]
   },

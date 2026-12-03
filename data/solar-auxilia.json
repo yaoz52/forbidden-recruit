@@ -3,7 +3,7 @@
  "name": "Liber Auxilia",
  "lang": "en",
  "army": "aux",
- "source": "Liber Auxilia, English edition 2025 (photographed pages) — pages are PDF page numbers; Tercio Transport slots read as Heavy Transport from the icons, to be checked",
+ "source": "Liber Auxilia (EN, 2025) — Tercio Transport slots read as Heavy Transport from the icons, to be checked",
  "equipmentLists": {
   "Auxilia Melee Weapons": [
    {
@@ -1856,7 +1856,29 @@
     "[Allegiance]",
     "Solar Auxilia"
    ],
-   "options": []
+   "options": [
+    {
+     "text": "Any Model in this Unit may have its Charonite claws exchanged for one of the following.",
+     "max": "models",
+     "choices": [
+      {
+       "name": "Charonite blade",
+       "points": 5
+      },
+      {
+       "name": "Charonite shredder",
+       "points": 5
+      },
+      {
+       "name": "Charonite crusher",
+       "points": 10
+      }
+     ],
+     "replaces": [
+      "Charonite claws"
+     ]
+    }
+   ]
   },
   {
    "id": "aux-lasrifle-section",
@@ -3209,6 +3231,10 @@
       },
       {
        "name": "Quad launcher",
+       "points": 20
+      },
+      {
+       "name": "Mole mortar",
        "points": 20
       }
      ],

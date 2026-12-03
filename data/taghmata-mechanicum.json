@@ -1524,8 +1524,7 @@
    "options": [
     {
      "text": "Toutes les Figurines de cette Unité doivent sélectionner une des options suivantes :",
-     "max": 1,
-     "all": true,
+     "max": "models",
      "required": true,
      "choices": [
       {

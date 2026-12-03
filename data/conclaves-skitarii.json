@@ -615,5 +615,102 @@
    "source": "Conclaves Skitarii v1.0 (FR)"
   }
  ],
- "detachments": []
+ "detachments": [],
+ "weapons": [
+  {
+   "name": "Arme de poing volt",
+   "kind": "tir",
+   "heads": [
+    "P",
+    "PF",
+    "FT",
+    "PA",
+    "D",
+    "Règles Spéciales",
+    "Traits"
+   ],
+   "values": [
+    "10",
+    "1",
+    "5",
+    "5",
+    "1",
+    "Pistolet, Déflagration (5)",
+    "Volkite, Assaut"
+   ],
+   "lang": "fr",
+   "source": "Conclaves Skitarii v1.0 (FR)",
+   "aliases": [
+    "Voltlock handgun"
+   ]
+  },
+  {
+   "name": "Charges Rad",
+   "kind": "tir",
+   "heads": [
+    "P",
+    "PF",
+    "FT",
+    "PA",
+    "D",
+    "Règles Spéciales",
+    "Traits"
+   ],
+   "values": [
+    "8",
+    "1",
+    "4",
+    "-",
+    "1",
+    "Phage (E)",
+    "Rad, Assaut"
+   ],
+   "lang": "fr",
+   "source": "Conclaves Skitarii v1.0 (FR)",
+   "aliases": [
+    "Rad charges"
+   ]
+  },
+  {
+   "name": "Grenades disruptrices",
+   "kind": "tir",
+   "heads": [
+    "P",
+    "PF",
+    "FT",
+    "PA",
+    "D",
+    "Règles Spéciales",
+    "Traits"
+   ],
+   "values": [
+    "8",
+    "1",
+    "4",
+    "-",
+    "1",
+    "Choc (Sonnée)",
+    "Disruption, Assaut"
+   ],
+   "lang": "fr",
+   "source": "Conclaves Skitarii v1.0 (FR)",
+   "aliases": [
+    "Haywire grenades"
+   ]
+  }
+ ],
+ "rules": {
+  "Déflagration (X)": {
+   "summary": "Les touches causant des dégâts génèrent des touches supplémentaires (valeur X = Force de ces touches) ; règle d'arme du Livre de Règles utilisée par les armes volkites et volt.",
+   "ref": "Livre de Règles"
+  },
+  "Bouclier répulsif": {
+   "summary": "Les touches contre cette Figurine ne profitent pas de Fléau des Blindages, et aucune Arme ne peut utiliser Fléau des Blindages pour ses Tests de Pénétration contre elle.",
+   "ref": "Liber Mechanicum"
+  },
+  "Projecteurs": {
+   "summary": "Les attaques de tir de Figurines ayant des projecteurs et la Ligne de Vue augmentent de +1 le seuil de Mitigation des Dégâts Dissimulé (Shrouded) de la cible (max 6+) ; une Figurine dotée de projecteurs ne peut pas utiliser Dissimulé pour annuler blessures ou touches.",
+   "ref": "Liber Mechanicum"
+  }
+ }
 }

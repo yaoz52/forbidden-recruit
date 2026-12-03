@@ -547,14 +547,22 @@ function detTokens(d, isRoot) {
     const u = UNITS[us.u]; if (!u) continue;
     const src = { det: d, who: unitLabel(us, u), where: kind === 'aux' ? detName(d) : '', role: s.role, slot: s.i, n: 0 };
     // QG : dans le Principal, un Apex ou un Auxiliaire ; pas pour un Allié (règle des Détachements Alliés)
-    if (s.role === 'QG' && kind !== 'allie') { src.kind = 'flex'; src.n = 1; out.push(src); continue; }
-    if (s.role === 'EM' || adv[s.i] === 'petty') {
+    // Tank Commander (X) (Journal Tactica : Tallarn) : au choix, le droit habituel OU X Auxiliaires à cases Blindés uniquement
+    const tc = (s.role === 'QG' && kind !== 'allie') || s.role === 'EM' ? ruleX(u, 'Tank Commander') : 0, alt = tc ? d.id + '#' + s.i : null;
+    if (s.role === 'QG' && kind !== 'allie') { src.kind = 'flex'; src.n = 1; if (alt) src.alt = { id: alt, k: 'std' }; out.push(src); }
+    else if (s.role === 'EM' || adv[s.i] === 'petty') {
       const eu = (typeof effUnit === 'function' ? effUnit(u, us, d, s) : u) || u, x = ruleX(eu, 'Officier de Ligne') || ruleX(eu, 'Officer of the Line') || 1;
-      src.kind = 'aux'; src.n = x; src.names = [u.name, u.countsAs].filter(Boolean); src.role = 'EM'; out.push(src);
+      src.kind = 'aux'; src.n = x; src.names = [u.name, u.countsAs].filter(Boolean); src.role = 'EM'; if (alt) src.alt = { id: alt, k: 'std' }; out.push(src);
     }
+    if (alt) out.push({ ...src, kind: 'aux', n: tc, names: [u.name], armour: true, alt: { id: alt, k: 'tank' } });
   }
+  const fd = (doctrineDef() || {}).freeDet;
+  if (fd && fd.per === d.type) out.push({ det: d, who: detName(d), where: '', role: 'DET', slot: -1, n: 1, kind: 'grant', names: [fd.det] });
   return out;
 }
+const reqOf = def => [].concat((def && def.requires) || []);
+/* Détachement à cases Blindés seulement (ou Armour Tercio de la Solar Auxilia) : ce qu'ouvre Tank Commander */
+const armourOnly = d => { const dd = detDef(d.type); return dd.kind === 'aux' && (dd.id === 'tercio-armour' || dd.slots.every(s => s.role === 'BL')); };
 /* Ancien résumé (cases du Principal + Apex, ou de l'Allié) : sert encore aux textes et aux règles « requires » simples */
 function grantsOne(d) { const g = { aux: 0, flex: 0, by: {} }; for (const t of detTokens(d)) { if (t.kind === 'flex') g.flex += t.n; else { g.aux += t.n; for (const n of t.names) g.by[n] = (g.by[n] || 0) + t.n; } } return g; }
 /* Répartition des droits (Livre de Règles, Organigramme de Croisade : les cases État-major et Quartier Général occupées
@@ -567,15 +575,22 @@ function allocDets(p, kids, apexKids = []) {
   // demandes : un détachement, ou une paire de détachements bonus du même type
   const dem = [], bonusOpen = {};
   for (const d of apexKids) dem.push({ dets: [d], apex: true });
-  for (const d of kids) { if (isBonus(d.type)) { const o = bonusOpen[d.type]; if (o && o.dets.length < 2) { o.dets.push(d); continue; } const nd = { dets: [d], req: detDef(d.type).requires }; bonusOpen[d.type] = nd; dem.push(nd); } else dem.push({ dets: [d], req: detDef(d.type).requires }); }
-  dem.forEach(x => { x.tok = x.dets.flatMap(d => detTokens(d)); x.sig = (x.apex ? 'A' : 'X') + (x.req || '') + '|' + x.tok.map(t => t.kind + (t.names || []).join('/') + t.n).sort().join(','); });
+  const fdet = ((doctrineDef() || {}).freeDet || {}).det;
+  for (const d of kids) { const rq = reqOf(detDef(d.type)), req = rq.length ? rq : null, grant = d.type === fdet ? d.type : null;
+    if (isBonus(d.type)) { const o = bonusOpen[d.type]; if (o && o.dets.length < 2) { o.dets.push(d); continue; } const nd = { dets: [d], req, arm: armourOnly(d) }; bonusOpen[d.type] = nd; dem.push(nd); } else dem.push({ dets: [d], req, grant, arm: armourOnly(d) }); }
+  dem.forEach(x => { x.tok = x.dets.flatMap(d => detTokens(d)); x.sig = (x.apex ? 'A' : x.grant ? 'G' : 'X') + (x.arm ? 'B' : '') + (x.req || []).join('/') + '|' + x.tok.map(t => t.kind + (t.names || []).join('/') + t.n + (t.armour ? 'B' : '')).sort().join(','); });
   dem.sort((a, b) => (b.req ? 1 : 0) - (a.req ? 1 : 0)); // les détachements à unité imposée d'abord
   const toks = []; const addTok = (s, dmIdx) => { for (let k = 0; k < s.n; k++) toks.push({ s, src: dmIdx, k }); };
   src.forEach(s => addTok(s, -1)); dem.forEach((x, i) => x.tok.forEach(s => addTok(s, i)));
   toks.sort((a, b) => (a.s.kind === 'flex') - (b.s.kind === 'flex')); // droits « Auxiliaire » d'abord : les cases QG restent libres pour un Apex
-  const fits = (t, x) => x.apex ? t.s.kind === 'flex' && (t.src === -1 || dem[t.src].apex) : x.req ? t.s.kind === 'aux' && t.s.names.includes(x.req) : true;
+  const fits = (t, x) => {
+    if (x.grant || t.s.kind === 'grant') return !!x.grant && t.s.kind === 'grant' && t.s.names.includes(x.grant);
+    if (t.s.armour) return !x.apex && x.arm; // Tank Commander : Auxiliaires à cases Blindés (l'Armour Tercio malgré son « requires »)
+    return x.apex ? t.s.kind === 'flex' && (t.src === -1 || dem[t.src].apex) : x.req ? t.s.kind === 'aux' && x.req.some(r => t.s.names.includes(r)) : true; };
+  // jetons alternatifs (Tank Commander) : prendre l'un des deux droits ferme l'autre
+  const altBad = (t, used) => t.s.alt && toks.some((u2, j2) => used[j2] && u2.s.alt && u2.s.alt.id === t.s.alt.id && u2.s.alt.k !== t.s.alt.k);
   const N = dem.length; let best = { n: -1 }, nodes = 0; const memo = new Set();
-  const tcls = t => t.s.kind + (t.s.names || []).join('/') + '@' + (t.src === -1 ? 'root' : dem[t.src].sig);
+  const tcls = t => t.s.kind + (t.s.names || []).join('/') + (t.s.alt ? '~' + t.s.alt.id + t.s.alt.k : '') + '@' + (t.src === -1 ? 'root' : dem[t.src].sig);
   toks.forEach(t => t.cls = tcls(t));
   const go = (reached, used, assign) => {
     const n = assign.size; if (n > best.n) best = { n, assign: new Map(assign) };
@@ -586,7 +601,7 @@ function allocDets(p, kids, apexKids = []) {
     const doneSig = new Set();
     for (let i = 0; i < N; i++) { if (reached[i] || doneSig.has(dem[i].sig)) continue; doneSig.add(dem[i].sig); // demandes identiques : une seule essayée
       const tried = new Set();
-      for (let j = 0; j < toks.length; j++) { const t = toks[j]; if (used[j] || (t.src !== -1 && !reached[t.src]) || !fits(t, dem[i])) continue;
+      for (let j = 0; j < toks.length; j++) { const t = toks[j]; if (used[j] || (t.src !== -1 && !reached[t.src]) || !fits(t, dem[i]) || altBad(t, used)) continue;
         const cls = t.cls; if (tried.has(cls)) continue; tried.add(cls); // jetons équivalents : un seul essai
         reached[i] = 1; used[j] = 1; assign.set(i, j); go(reached, used, assign); assign.delete(i); used[j] = 0; reached[i] = 0;
         if (best.n === N) return; } } };
@@ -594,16 +609,23 @@ function allocDets(p, kids, apexKids = []) {
   const okIdx = new Set(best.assign.keys()), byDet = new Map();
   for (const [i, j] of best.assign) for (const d of dem[i].dets) byDet.set(d, toks[j]);
   const reachedDets = dem.filter((x, i) => okIdx.has(i)).flatMap(x => x.dets), unreached = dem.filter((x, i) => !okIdx.has(i)).flatMap(x => x.dets);
-  const live = t => t.src === -1 || okIdx.has(t.src), usedTok = new Set(best.assign.values());
-  const free = toks.filter((t, j) => !usedTok.has(j) && live(t));
+  const live = t => t.src === -1 || okIdx.has(t.src), usedTok = new Set(best.assign.values()), usedArr = toks.map((t, j) => usedTok.has(j));
+  const free = toks.filter((t, j) => !usedTok.has(j) && live(t) && !altBad(t, usedArr));
+  // places libres à annoncer : pour un choix Tank Commander encore ouvert, un seul côté (le plus grand)
+  const freeN = free.filter(t => { if (!t.s.alt) return true; const g = free.filter(u => u.s.alt && u.s.alt.id === t.s.alt.id), std = g.filter(u => u.s.alt.k === 'std').length, tank = g.length - std;
+    return std && tank ? (t.s.alt.k === 'tank') === (tank >= std) : true; });
   const sources = [...src, ...dem.filter((x, i) => okIdx.has(i)).flatMap(x => x.tok)];
-  return { reached: reachedDets, unreached, byDet, free, sources, toks, cap: toks.filter(live).length, used: best.assign.size, extra: dem.filter((x, i) => okIdx.has(i) && !x.apex).reduce((a, x) => a + x.tok.reduce((b, s) => b + s.n, 0), 0) };
+  // droits ouverts : un jeton par droit, le meilleur côté seulement pour les droits alternatifs
+  const capOf = () => { let n = 0; const grp = {}; toks.filter(live).forEach((t, j) => { if (!t.s.alt) n++; else { const g = grp[t.s.alt.id] = grp[t.s.alt.id] || {}; g[t.s.alt.k] = (g[t.s.alt.k] || 0) + 1; } });
+    for (const [id, g] of Object.entries(grp)) { const usedK = toks.find((t, j) => usedTok.has(j) && t.s.alt && t.s.alt.id === id); n += usedK ? g[usedK.s.alt.k] : Math.max(...Object.values(g)); } return n; };
+  return { reached: reachedDets, unreached, byDet, free, freeN, sources, toks, cap: capOf(), used: best.assign.size, extra: dem.filter((x, i) => okIdx.has(i) && !x.apex).reduce((a, x) => a + x.tok.reduce((b, s) => b + s.n, 0), 0) };
 }
 const allocOf = p => p === mainDet() ? allocDets(p, childrenOf(p, 'aux'), childrenOf(p, 'apex')) : allocDets(p, childrenOf(p, 'aux'));
 const vowDef = id => (DB.core.vows || []).find(v => v.id === id);
 const vowsTaken = self => { const t = new Set(); army.dets.forEach(d => Object.values(d.units).forEach(x => { if (x && x !== self && x.vow) t.add(x.vow); })); return t; };
 const countAdv = id => army.dets.reduce((a, d) => a + Object.entries(d.adv).filter(([i, v]) => v === id && d.units[i]).length, 0);
-const doctrineDef = () => (DB.core.doctrines || []).find(d => d.id === army.doctrine && d.army === armyOf(army.faction));
+const doctrineDef = () => (DB.core.doctrines || []).find(d => d.id === army.doctrine && d.army === armyOf(army.faction) && (!d.allegiance || d.allegiance === army.allegiance));
+const designationDef = () => (DB.core.designations || []).find(d => d.id === army.designation && d.army === armyOf(army.faction));
 const ritesFor = () => (DB.core.rites || []).filter(r => r.faction === army.faction);
 const riteDef = () => { const rs = ritesFor(); return rs.find(r => r.id === army.rite) || rs.find(r => !r.allegiance || r.allegiance === army.allegiance) || null; };
 const riteLabel = () => { const r = riteDef(); return r ? L`Rite : ` + r.name : ''; };
@@ -620,9 +642,10 @@ const childrenOf = (p, kind) => army.dets.filter(d => detDef(d.type).kind === ki
    Un détachement vide n'apporte aucun droit : seuls comptent son genre, son « requires » et s'il est de doctrine. */
 const ALLOC_MEMO = { key: '', map: new Map() };
 function allocProbe(p, def, run) {
-  const st = JSON.stringify(army.dets) + '|' + (army.doctrine || '') + '|' + army.faction;
+  const st = JSON.stringify(army.dets) + '|' + (army.doctrine || '') + '|' + army.faction + '|' + army.allegiance;
   if (ALLOC_MEMO.key !== st) { ALLOC_MEMO.key = st; ALLOC_MEMO.map.clear(); }
-  const k = p.id + '|' + def.kind + '|' + (def.requires || '') + '|' + (isBonus(def.id) ? def.id : '');
+  const fd = ((doctrineDef() || {}).freeDet || {}).det;
+  const k = p.id + '|' + def.kind + '|' + reqOf(def).join('/') + '|' + (isBonus(def.id) ? def.id : '') + '|' + (fd === def.id ? 'G' : '') + (((doctrineDef() || {}).freeDet || {}).per === def.id ? 'P' : '') + (def.kind === 'aux' && def.slots && (def.id === 'tercio-armour' || def.slots.every(s => s.role === 'BL')) ? 'B' : '');
   if (!ALLOC_MEMO.map.has(k)) ALLOC_MEMO.map.set(k, run()); return ALLOC_MEMO.map.get(k);
 }
 function canAddDet(def) {
@@ -668,8 +691,9 @@ function canAddDet(def) {
     const fits = allocProbe(p, def, () => { const probe = { type: def.id, units: {}, adv: {} }, R = p === main ? allocDets(p, [...childrenOf(p, 'aux'), probe], childrenOf(p, 'apex')) : allocDets(p, [...childrenOf(p, 'aux'), probe]);
       return !R.unreached.includes(probe) && R.unreached.every(d => R0.unreached.includes(d)); });
     if (!fits) {
-      const had = def.requires && R0.sources.some(s => s.kind === 'aux' && s.names.includes(def.requires));
-      if (def.requires && (!had || R0.free.length)) why.push(L`${detName(p)} : nécessite une unité « ${def.requires} » dans une case État-major${had ? L` (déjà utilisée)` : ''}`);
+      const rq = reqOf(def), fdt = (doctrineDef() || {}).freeDet, had = rq.length && R0.sources.some(s => s.kind === 'aux' && rq.some(r => s.names.includes(r)));
+      if (fdt && fdt.det === def.id) why.push(L`${detName(p)} : un ${def.name} par ${(detDef(fdt.per) || {}).name || fdt.per} de l'armée`);
+      else if (rq.length && (!had || R0.free.length)) why.push(L`${detName(p)} : nécessite une unité « ${rq.join(' / ')} » dans une case État-major${had ? L` (déjà utilisée)` : ''}`);
       else if (!R0.cap) why.push(L`${detName(p)} : aucune case État-major ou Quartier Général occupée`);
       else why.push(L`${detName(p)} : ${R0.used}/${R0.cap} détachement(s) auxiliaire(s) déjà utilisé(s)`);
       continue;
@@ -684,7 +708,7 @@ function canAddDet(def) {
 function advOptions(det, slot) {
   const us = det.units[slot.i], u = us && UNITS[us.u];
   const ddef = detDef(det.type), da = ddef.foreign || armyOf(detFaction(det)), oaths = detOaths(det), onlyAdv = (oaths.find(o => o.onlyAdv) || {}).onlyAdv || ddef.onlyAdv;
-  return DB.core.primeAdvantages.filter(a => (a.army ? a.army === da : !ddef.rankOnly) && (!a.onlyDetTypes || a.onlyDetTypes.includes(det.type)) && (!a.detFaction || a.detFaction === detFaction(det))
+  return DB.core.primeAdvantages.filter(a => (a.army ? a.army === da : !ddef.rankOnly) && (!a.onlyDetTypes || a.onlyDetTypes.includes(det.type)) && (!a.mode || a.mode === modeDef().id) && (!a.detFaction || a.detFaction === detFaction(det))
     && (!a.faction || a.faction === detFaction(det)) && (!a.oath || oaths.some(o => o.id === a.oath)) && (!a.legacy || legacyOn()) && (!onlyAdv || a.id === onlyAdv)).map(a => {
     let ok = true, why = '';
     const usedElsewhere = Object.entries(det.adv).some(([i, v]) => v === a.id && +i !== slot.i);
@@ -735,7 +759,6 @@ function validateMore(out, err) {
   const info = msg => out.push({ level: 'info', msg });
   const md = mainDef(), main = mainDet();
   const all = army.dets.flatMap(d => slotsOf(d).filter(s => d.units[s.i]).map(s => ({ d, s, us: d.units[s.i], u: UNITS[d.units[s.i].u] })).filter(x => x.u));
-  for (const x of all) if (x.u.unverified) warn(L`${x.u.name} : profil issu de données communautaires non vérifiées (BSData). Vérifiez-le dans le Journal Tactica: Zone Mortalis.`, x.d, x.s.i);
   // Legacies
   const ad = armyDef();
   if (!legacyOn() && (ad.legacy || factionInfo(army.faction).legacy)) err(L`${army.faction} : liste Legacies, décochez « Exclure les unités Legacies » (étape 1).`);
@@ -885,8 +908,9 @@ function validate() {
   for (const p of [main, ...army.dets.filter(d => detDef(d.type).kind === 'allie')]) {
     const g = grants(p), kids = childrenOf(p, 'aux'), R = allocOf(p), bad = R.unreached.filter(d => detDef(d.type).kind === 'aux');
     if (bad.length) {
-      const k = bad[bad.length - 1], r = detDef(k.type).requires;
-      if (r && R.free.length) err(L`${detName(k)} : nécessite une unité « ${r} » dans une case État-major de ${detName(p)} ou de ses détachements rattachés (${g.by[r] || 0} droit(s)).`, k);
+      const k = bad[bad.length - 1], rq = reqOf(detDef(k.type)), r = rq.join(' / '), fdt = (doctrineDef() || {}).freeDet;
+      if (fdt && fdt.det === k.type) err(L`${detName(k)} : un seul ${detDef(k.type).name} par ${(detDef(fdt.per) || {}).name || fdt.per} de l'armée.`, k);
+      else if (rq.length && R.free.length) err(L`${detName(k)} : nécessite une unité « ${r} » dans une case État-major de ${detName(p)} ou de ses détachements rattachés (${rq.reduce((a, x) => a + (g.by[x] || 0), 0)} droit(s)).`, k);
       else err(L`${detName(p)} : ${auxUse(kids)} Détachement(s) Auxiliaire(s) rattaché(s) pour ${auxUse(kids) - bad.length} autorisé(s) par les cases État-major${p === main ? L` et Quartier Général` : ''} occupées (un détachement ne peut pas se débloquer lui-même) (p. 280).`, k);
     }
     if (p === main && apex <= gm.flex) { const ba = R.unreached.filter(d => detDef(d.type).kind === 'apex'); if (ba.length) err(L`${apex} Détachement(s) d'Apex pour ${gm.flex} case(s) Quartier Général occupée(s) : chaque Apex requiert une case QG occupée (p. 280).`, ba[ba.length - 1]); }
@@ -1059,10 +1083,10 @@ function renderInner() {
     const roots = [main, ...army.dets.filter(d => detDef(d.type).kind === 'allie')], Rs = roots.map(allocOf);
     // une paire de doctrine « bonus » entamée laisse une place gratuite (seconde moitié de la paire)
     const halfPairs = Rs.reduce((a, R) => { const c = {}; R.reached.filter(d => isBonus(d.type)).forEach(d => c[d.type] = (c[d.type] || 0) + 1); return a + Object.values(c).filter(n => n % 2).length; }, 0);
-    const fA = halfPairs + Rs.reduce((a, R) => a + R.free.filter(t => t.s.kind === 'aux').length, 0), fF = Rs.reduce((a, R) => a + R.free.filter(t => t.s.kind === 'flex').length, 0);
+    const fA = halfPairs + Rs.reduce((a, R) => a + R.freeN.filter(t => t.s.kind === 'aux' || t.s.kind === 'grant').length, 0), fF = Rs.reduce((a, R) => a + R.freeN.filter(t => t.s.kind === 'flex').length, 0);
     // détachement de doctrine : un droit compatible en ouvre une paire (2 détachements)
     const bdef = doctrineDef() && doctrineDef().bonusDet ? detDef(doctrineDef().bonusDet) : null, breq = bdef && bdef.requires;
-    const pairMore = bdef ? Rs.reduce((a, R) => a + R.free.filter(t => breq ? t.s.kind === 'aux' && (t.s.names || []).includes(breq) : true).length, 0) : 0;
+    const pairMore = bdef ? Rs.reduce((a, R) => a + R.freeN.filter(t => t.s.armour ? (bdef.id === 'tercio-armour' || bdef.slots.every(s => s.role === 'BL')) : breq ? t.s.kind === 'aux' && [].concat(breq).some(r => (t.s.names || []).includes(r)) : t.s.kind !== 'grant').length, 0) : 0;
     const tot = Rs.reduce((a, R) => a + R.cap, 0), fromAux = Rs.reduce((a, R) => a + R.extra, 0), apexOk = fF && DB.detachments.some(d => d.kind === 'apex' && canAddDet(d).ok);
     const head = !tot ? L`Aucune case État-major ou Quartier Général occupée : remplissez-en pour ouvrir des Détachements Auxiliaires.`
       : fA + fF ? L`Vous pouvez encore ajouter ${fA + fF} détachement(s)` + (apexOk ? L` (dont ${fF} Auxiliaire ou Apex)` : '') + (pairMore ? L`, jusqu'à ${fA + fF + pairMore} avec les détachements ${bdef.name}, qui vont par paires` : '') + '.' : L`Tous vos droits à détachement sont utilisés.`;
@@ -1102,7 +1126,7 @@ function renderWizard(issues) {
       el('h3', {}, L`Type de bataille`), el('div', { class: 'choices wide' }, (DB.core.modes || []).map(m => choice(m.name, m.limit ? L`Limite imposée : ${m.limit} points` : m.note || L`Limite libre, 3000 points par défaut`, m.id === md.id, () => { army.mode = m.id; if (m.limit) army.limit = m.limit; else if (m.defaultLimit) army.limit = Math.max(army.limit, m.defaultLimit); else if (army.limit < 2000) army.limit = 3000; touch(); }))),
       el('h3', {}, L`Limite de Points`));
     w.append(el('label', { class: 'legacy-box' }, el('input', { type: 'checkbox', checked: !!army.noLegacies, onchange: e => { army.noLegacies = e.target.checked; touch(); } }),
-      el('span', {}, el('b', {}, L`Exclure les unités Legacies (Héritages)`), el('i', {}, L`Unités, détachements, options et listes des PDF « Legacies of the Age of Darkness » : Legacies Astartes, Auxilia et Mechanicum, Inductii, Blackshields, Shattered Legions, Imperialis Militia, Legio Custodes, Daemons of the Ruinstorm, Fortifications. À convenir avec votre adversaire.`))));
+      el('span', {}, el('b', {}, L`Exclure les unités Legacies (Héritages)`), el('i', {}, L`Unités, détachements, options et listes des publications « Legacies of the Age of Darkness » : Legacies Astartes, Auxilia et Mechanicum, Inductii, Blackshields, Shattered Legions, Imperialis Militia, Legio Custodes, Daemons of the Ruinstorm, Fortifications. À convenir avec votre adversaire.`))));
     if (md.limit) w.append(el('div', { class: 'choices wide' }, choice(md.limit + L` points`, md.ref || '', true, () => {})));
     else {
       const std = [2000, 2500, 3000, 3500, 4000], custom = !std.includes(army.limit);
@@ -1113,7 +1137,7 @@ function renderWizard(issues) {
   }
   if (step === 2) {
     w.append(el('h2', {}, L`Choisir l'Allégeance et la Faction`), el('p', {}, L`L'Allégeance vaut pour toute l'armée. La Faction est celle du Détachement Principal et des détachements qui lui sont rattachés.`),
-      el('h3', {}, L`Allégeance`), el('div', { class: 'choices wide' }, [['Loyaliste', L`Fidèle à l'Empereur`], ['Renégat', L`Rallié au Maître de Guerre`]].map(([a, t]) => choice(a, t, army.allegiance === a, () => { army.allegiance = a; touch(); }))),
+      el('h3', {}, L`Allégeance`), el('div', { class: 'choices wide' }, [['Loyaliste', L`Fidèle à l'Empereur`], ['Renégat', L`Rallié au Maître de Guerre`]].map(([a, t]) => choice(a, t, army.allegiance === a, () => { army.allegiance = a; if (army.doctrine && !doctrineDef()) army.doctrine = null; touch(); }))),
       ...(DB.core.armies || []).filter(a => !a.hidden && a.factions.length).flatMap(a => [el('h3', {}, L`Faction — ` + a.name + (a.legacy ? L` (Legacies)` : '')), el('div', { class: 'choices' }, a.factions.map(f => {
         const leg = a.legacy || factionInfo(f).legacy, al = factionInfo(f).allegiance || a.allegiance, off = (leg && !legacyOn());
         const b = choice(f, [leg ? L`Legacies` : '', al ? L`${al} uniquement` : ''].filter(Boolean).join(' · '), army.faction === f, () => { if (off) return flash(L`${f} : décochez « Exclure les unités Legacies » à l'étape 1.`); army.faction = f; syncMain(); if (!doctrineDef()) army.doctrine = null; touch(); });
@@ -1137,7 +1161,12 @@ function renderWizard(issues) {
         const b = choice(r.name + ' — ' + r.tactica, L`${r.tacticaText} Posture « ${r.posture} » : ${r.postureText}${r.allegiance ? L` Réservé aux armées ` + r.allegiance + 'es.' : ''}`, riteDef() === r, () => { if (bad) return flash(L`${r.name} : réservé aux armées d'Allégeance ${r.allegiance}.`); army.rite = r.id; touch(); });
         if (bad) { b.classList.add('off'); b.title = L`Réservé aux armées d'Allégeance ${r.allegiance}`; } return b; })));
     const docs = (DB.core.doctrines || []).filter(d => d.army === armyOf(army.faction));
-    if (docs.length) w.append(el('h3', {}, L`Doctrine de Cohorte (une seule, facultative)`), el('div', { class: 'choices wide' }, choice(L`Aucune`, '', !army.doctrine, () => { army.doctrine = null; touch(); }), docs.map(d => choice(d.name, d.text, army.doctrine === d.id, () => { army.doctrine = d.id; touch(); }))));
+    if (docs.length) w.append(el('h3', {}, L`Doctrine de Cohorte (une seule, facultative)`), el('div', { class: 'choices wide' }, choice(L`Aucune`, '', !army.doctrine, () => { army.doctrine = null; touch(); }), docs.map(d => { const bad = d.allegiance && d.allegiance !== army.allegiance;
+      const b = choice(d.name, d.allegiance ? [d.text, ' ', el('small', {}, L`Réservé aux armées d'Allégeance ${d.allegiance}.`)] : d.text, army.doctrine === d.id && !bad, () => { if (bad) return flash(L`${d.name} : réservé aux armées d'Allégeance ${d.allegiance}.`); army.doctrine = d.id; touch(); });
+      if (bad) { b.classList.add('off'); b.title = L`Réservé aux armées d'Allégeance ${d.allegiance}`; } return b; })));
+    const dsgs = (DB.core.designations || []).filter(d => d.army === armyOf(army.faction));
+    if (dsgs.length) w.append(el('h3', {}, L`Legiones Auxilia Designation (une seule, facultative)`), el('div', { class: 'choices wide' }, choice(L`Aucune`, '', !army.designation, () => { army.designation = null; touch(); }),
+      dsgs.map(d => choice(d.name + ' — ' + d.legion, L`Réaction avancée ${d.reaction}, au lieu de ${d.barred}.`, army.designation === d.id, () => { army.designation = d.id; touch(); }))));
   }
   const errs = issues.filter(i => i.level === 'err').length;
   $('#wiznav').replaceChildren(
@@ -1218,7 +1247,7 @@ function openPicker(det, slot) {
   if (hiddenLeg) body.append(el('p', { class: 'note' }, L`${hiddenLeg} unité(s) Legacies masquée(s) : décochez « Exclure les unités Legacies » à l'étape 1 pour les voir.`));
   const mk = ([u, a]) => el('button', { type: 'button', class: 'pick' + (a.ok ? '' : ' ko'), 'data-n': norm(u.name + ' ' + trData(u.name)), disabled: !a.ok, onclick: () => {
     det.units[slot.i] = { u: u.id, extra: 0, opts: {} }; sel = { det: det.id, slot: slot.i }; dlg.close(); touch(); openEditor(); setTimeout(() => { const e = $('#editor'); if (e) e.focus({ preventScroll: true }); }, 0); } },
-    el('span', {}, el('b', {}, u.name, u.legacy ? el('small', { class: 'tag' }, L`Legacies`) : null, u.lang === 'en' ? el('small', { class: 'tag' }, 'EN') : null, u.unverified ? el('small', { class: 'tag warn' }, L`Non vérifié`) : null), el('i', {}, a.ok ? u.models.map(m => `${m.count} ${trData(m.name)}`).join(', ') : a.why)),
+    el('span', {}, el('b', {}, u.name, u.legacy ? el('small', { class: 'tag' }, L`Legacies`) : null, u.lang === 'en' ? el('small', { class: 'tag' }, 'EN') : null, null), el('i', {}, a.ok ? u.models.map(m => `${m.count} ${trData(m.name)}`).join(', ') : a.why)),
     el('span', { class: 'pp' + (a.ok && u.points > left ? ' over' : '') }, u.points + L` pts`));
   if (saL.length) {
     body.append(el('h4', {}, L`Quartier Général dans cette case (${advDef('affectation').name})`), el('p', { class: 'note' }, advDef('affectation').text));
@@ -1250,7 +1279,7 @@ function openDetPicker(kinds) {
     const add = parent => { army.dets.push({ id: uid(), type: def.id, parent: parent ? parent.id : null, units: {}, adv: {}, bonusRole: null, faction: '' }); dlg.close(); touch(); };
     const b = el('div', { class: 'pick det-pick' + (c.ok ? '' : ' ko') },
       el('span', {}, el('b', {}, def.name), slotSummary(def.slots),
-        el('i', {}, c.ok ? (def.requires ? L`Ouvert par votre ${def.requires}. ` : '') + (def.note || '') : c.why)),
+        el('i', {}, c.ok ? (def.requires ? L`Ouvert par votre ${[].concat(def.requires).join(' / ')}. ` : '') + (def.note || '') : c.why)),
       c.ok ? el('span', { class: 'acts' }, (c.parents || [null]).map(p => el('button', { type: 'button', class: 'btn', onclick: () => add(p) }, c.parents && c.parents.length > 1 ? L`Rattacher : ${detName(p)}` : L`Ajouter`))) : null);
     body.append(b);
   }
@@ -1355,7 +1384,7 @@ function renderEditor(issues) {
     const av = optAvail(o, us, oi), cap = Math.min(max, av.cap);
     const ok_ = okey(u, oi), picked = ((us.opts = us.opts || {})[ok_] = us.opts[ok_] || {});
     const blocked = (o.notVariant != null && us.variant === o.notVariant) || (o.onlyVariant != null && us.variant !== o.onlyVariant);
-    const f = el('fieldset', { class: blocked ? 'ko' : '' }, el('legend', {}, optText(o), o.legacy ? el('small', { class: 'tag' }, L`Legacies`) : null, o.lang === 'en' && !o.legacy && LANG === 'fr' ? el('small', { class: 'tag', title: L`Option de la version anglaise à jour (Wahapedia), absente du livre français` }, 'EN') : null, o.faction ? el('small', { class: 'tag' }, o.faction) : null, max > 1 ? el('i', {}, ` ${cnt}/${cap}`) : null));
+    const f = el('fieldset', { class: blocked ? 'ko' : '' }, el('legend', {}, optText(o), o.legacy ? el('small', { class: 'tag' }, L`Legacies`) : null, o.lang === 'en' && !o.legacy && LANG === 'fr' ? el('small', { class: 'tag', title: L`Option de l'édition anglaise à jour, absente du livre français` }, 'EN') : null, o.faction ? el('small', { class: 'tag' }, o.faction) : null, max > 1 ? el('i', {}, ` ${cnt}/${cap}`) : null));
     if (av.why && cap < max) f.append(el('p', { class: 'note lim' }, L`Limité à ${cap} : ${av.why}.`));
     if (o.ref) f.append(el('p', { class: 'note' }, o.ref));
     if (blocked) f.append(el('p', { class: 'note' }, o.onlyVariant != null ? L`Réservé à ${u.variants[o.onlyVariant].name}.` : L`Inaccessible à ${u.variants[us.variant].name}.`));
@@ -1394,7 +1423,6 @@ function renderEditor(issues) {
   if (u.sectionsPending) host.append(el('p', { class: 'note pending' }, L`Équipement, règles ou type de cette unité incomplets dans la base (page mal lisible) : à compléter d'après le livre.`));
   if (u.optionsPending) host.append(el('p', { class: 'note pending' }, L`Options d'équipement de cette unité pas encore saisies dans la base : seul le coût de base est compté.`));
   const eu = effUnit(u, us);
-  if (u.unverified) host.append(el('p', { class: 'note warn' }, L`Profil non vérifié — source : ` + (u.source || L`données communautaires`) + L`. Comparez avec le Journal Tactica avant de jouer.` + (u.note ? ' ' + u.note : '')));
   if (eu.effects) host.append(el('p', { class: 'note' }, L`Appliqué : ` + [...new Set(eu.effects)].map(trData).join(', ') + '.'));
   host.append(el('h4', {}, L`Profil`), ...statTable(eu, us));
   { const ws = unitWeapons(u, us); if (ws.length) host.append(el('h4', {}, L`Profils d'armes`), weaponTables(ws)); }
@@ -1451,7 +1479,7 @@ document.addEventListener('focusout', e => { if (e.target.closest('[data-rule]')
 document.addEventListener('click', e => { const t = e.target.closest('[data-rule]'); if (t) { showTip(t); e.stopPropagation(); } else $('#tip').hidden = true; });
 
 /* ---------- Feuille d'armée (impression / PDF) ---------- */
-const wkey = n => String(n).toLowerCase().replace(/’/g, "'").replace(/^(two |deux |trois |quatre |six |paire de |pair of )/, '').replace(/^(turret|hull \(front\)|hull|sponson|pintle|co-axial|centreline|arm|boresight|carapace)( mounted)? /, '').replace(/ (de tourelle|de coque.*|latéra\w*|sur pivot|d'axe central|d'axe médian|de bras|de carapace|dorsale?|coaxiale?)$/, '').split(' ').map(x => x.replace(/s$/, '')).join(' ').trim();
+const wkey = n => String(n).toLowerCase().replace(/’/g, "'").replace(/^(two |deux |trois |quatre |six |paire de |pair of |un |une |one |an? )/, '').replace(/^(turret|hull \(front\)|hull|sponson|pintle|co-axial|centreline|arm|boresight|carapace)( mounted)? /, '').replace(/ (de tourelle|de coque.*|latéra\w*|sur pivot|d'axe central|d'axe médian|de bras|de carapace|dorsale?|coaxiale?)$/, '').split(' ').map(x => x.replace(/s$/, '')).join(' ').trim();
 function unitWeapons(u, us) {
   if (!DB.weapons.length) return [];
   const names = [...currentWargear(u, us).map(w => w.split(' : ').pop().replace(/\s*\(.*\)$/, ''))];
@@ -1545,7 +1573,7 @@ function openLists() {
   body.append(el('p', { class: 'note' }, L`Les listes sont enregistrées automatiquement dans l'application, sur cet appareil : rien à faire. « PDF » crée la feuille d'armée, « Texte » un fichier lisible que l'on peut aussi réimporter sur un autre appareil.`));
   dlg.showModal();
 }
-const APP_VERSION = '2026.11-r';
+const APP_VERSION = '2026.11-s';
 const UPDATE_DEFAULT = 'https://yaoz52.github.io/forbidden-recruit';
 /* Vraiment sur le site ? L'appli Android tourne sur https://localhost et l'appli Windows/Mac en file:// :
    dans ces cas, les mises à jour et les liens de partage passent par l'adresse publique du site. */
@@ -2321,8 +2349,8 @@ function detTree() {
     const R = allocOf(root), src = R.sources.map(s => ({ ...s, ref: s }));
     const tokens = R.toks.filter(t => R.free.includes(t) || [...R.byDet.values()].includes(t)).map(t => ({ s: src.find(x => x.ref === t.s), t, dets: [...R.byDet].filter(([d, x]) => x === t).map(([d]) => d) }));
     const node = (d, cls) => el('button', { type: 'button', class: 'dt-node ' + cls, onclick: () => { const x = $(`[data-det="${d.id}"]`); if (x) x.scrollIntoView({ behavior: 'smooth', block: 'start' }); else if (d === mainDet()) { goStep(3); scrollTo({ top: 0, behavior: 'smooth' }); } } }, el('b', {}, detName(d)), el('i', {}, KIND[detDef(d.type).kind] + ' · ' + detPoints(d) + ' pts'));
-    const free = t => el('button', { type: 'button', class: 'dt-node free', onclick: () => openDetPicker(t.s.kind === 'flex' ? ['aux', 'apex'] : ['aux']) }, el('b', {}, '＋ ' + (t.s.kind === 'flex' ? L`Auxiliaire ou Apex` : L`Détachement Auxiliaire`)), el('i', {}, L`Place libre — toucher pour choisir`));
-    const rows = src.length ? src.map(s => el('li', {}, el('div', { class: 'dt-src' }, el('span', { class: 'dt-r r-' + s.role }, role(s.role).short), el('span', {}, s.who), s.where ? el('small', {}, L`dans ${s.where}`) : null, s.n > 1 && s.kind === 'aux' ? el('small', {}, L`Officier de Ligne (${s.n})`) : null),
+    const free = t => el('button', { type: 'button', class: 'dt-node free', onclick: () => openDetPicker(t.s.kind === 'flex' ? ['aux', 'apex'] : ['aux']) }, el('b', {}, '＋ ' + (t.s.kind === 'flex' ? L`Auxiliaire ou Apex` : t.s.kind === 'grant' ? ((detDef(t.s.names[0]) || {}).name || '') : t.s.armour ? L`Auxiliaire Blindés` : L`Détachement Auxiliaire`)), el('i', {}, L`Place libre — toucher pour choisir`));
+    const rows = src.length ? src.map(s => el('li', {}, el('div', { class: 'dt-src' }, el('span', { class: 'dt-r r-' + s.role }, s.kind === 'grant' ? '＋' : role(s.role).short), el('span', {}, s.who), s.where ? el('small', {}, L`dans ${s.where}`) : null, s.armour ? el('small', {}, L`Tank Commander (${s.n}) : Blindés seulement, au lieu du droit ci-dessus`) : s.n > 1 && s.kind === 'aux' ? el('small', {}, L`Officier de Ligne (${s.n})`) : null),
       el('div', { class: 'dt-kids' }, tokens.filter(t => t.s === s).flatMap(t => t.dets.length ? t.dets.map(d => node(d, detDef(d.type).kind === 'apex' ? 'apex' : 'aux')) : [free(t)]))))
       : [el('li', { class: 'dt-none' }, isMain ? L`Placez un Quartier Général ou un État-major dans le Détachement Principal pour ouvrir des détachements.` : L`Aucune case État-major occupée dans ce détachement allié.`)];
     const orphans = R.unreached;
@@ -2424,8 +2452,11 @@ function memoData() {
   const types = new Set(), traits = new Set();
   for (const d of army.dets) for (const us of Object.values(d.units)) { const u = UNITS[us.u]; if (!u) continue; (u.types || []).forEach(t => types.add(t)); (u.traits || []).forEach(t => traits.add(t)); }
   const T = [...types].join(' '), Tr = [...traits].join(' ');
-  const adv = (R.advanced || []).filter(r => r.when === 'always' || (r.when.startsWith('types:') && new RegExp(r.when.slice(6), 'i').test(T)) || (r.when.startsWith('traits:') && new RegExp(r.when.slice(7), 'i').test(Tr)));
-  const legion = legionsOfArmy().map(Lg => R.legion && R.legion[Lg] && { ...R.legion[Lg], legion: Lg }).filter(Boolean);
+  const dsg = designationDef(), barred = dsg && dsg.barred, facs = new Set([army.faction, ...army.dets.map(d => detFaction(d))]);
+  const whenOk = w => w === 'always' || (w.startsWith('types:') && new RegExp(w.slice(6), 'i').test(T)) || (w.startsWith('traits:') && new RegExp(w.slice(7), 'i').test(Tr))
+    || (w.startsWith('rite:') && !!rite && rite.id === w.slice(5)) || (w.startsWith('faction:') && facs.has(w.slice(8))) || (w.startsWith('designation:') && !!dsg && dsg.id === w.slice(12));
+  const adv = (R.advanced || []).filter(r => whenOk(r.when || '') && r.name !== barred);
+  const legion = legionsOfArmy().filter(Lg => !adv.some(r => r.replacesLegionReaction && (!r.faction || r.faction === Lg))).map(Lg => R.legion && R.legion[Lg] && { ...R.legion[Lg], legion: Lg }).filter(Boolean);
   const weapons = new Map(); for (const d of D.dets) for (const u of d.units) for (const w of u.weapons || []) if (!weapons.has(w.name)) weapons.set(w.name, w);
   return { D, R, rite, adv, legion, weapons: [...weapons.values()].sort((a, b) => a.name.localeCompare(b.name)) };
 }
@@ -2439,7 +2470,7 @@ function renderMemo(host) {
   const card = (title, kids, tag) => kids.length ? el('section', { class: 'panel memo' }, el('h3', {}, title, tag ? el('small', { class: 'tag' }, tag) : null), kids) : null;
   const item = (n, t, meta) => el('div', { class: 'mi' }, el('b', {}, n), meta ? el('small', {}, meta) : null, el('p', {}, t));
   if (M.rite && hit(M.rite.name, M.rite.tactica, M.rite.tacticaText, M.rite.posture, M.rite.postureText)) host.append(card(L`Rite de Guerre — ` + M.rite.name, [item(M.rite.tactica, M.rite.tacticaText, L`Tactica`), item(M.rite.posture, M.rite.postureText, L`Gambit`)]));
-  const rx = [...(M.R.core || []).filter(r => hit(r.name, r.summary)).map(r => item(r.name, r.summary, L`Réaction de base · ${r.phase} · ${r.cost} point`)),
+  const rx = [...(M.R.core || []).filter(r => hit(r.name, r.summary) && !(designationDef() && designationDef().barred === r.name)).map(r => item(r.name, r.summary, L`Réaction de base · ${r.phase} · ${r.cost} point`)),
     ...M.legion.filter(r => hit(r.name, r.summary, r.trigger)).map(r => item(r.name, r.summary + (r.trigger ? ' — ' + r.trigger : ''), L`Réaction avancée · ${r.legion} · ${r.cost} point`)),
     ...M.adv.filter(r => hit(r.name, r.summary)).map(r => item(r.name, r.summary, L`Réaction avancée · ${r.cost} point`))];
   if (rx.length) host.append(card(L`Réactions`, [...rx, el('p', { class: 'note' }, M.R.note || '')], 'EN'));

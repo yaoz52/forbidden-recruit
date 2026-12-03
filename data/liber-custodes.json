@@ -3,7 +3,7 @@
  "name": "Liber Custodes",
  "lang": "en",
  "army": "cust",
- "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+ "source": "Liber Custodes (EN, 2026)",
  "units": [
   {
    "id": "lc-constantin-valdor",
@@ -39,7 +39,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "The Apollonian Spear",
     "Misericordia",
@@ -96,7 +96,7 @@
     }
    ],
    "army": "anat",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "The Sword of Oblivion",
     "Archaeotech pistol"
@@ -153,7 +153,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Eternity spear",
     "Misericordia",
@@ -227,7 +227,7 @@
     }
    ],
    "army": "anat",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Paragon blade"
    ],
@@ -281,7 +281,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Eternity blade",
     "Misericordia",
@@ -361,7 +361,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Aquilon Terminator",
     "max": 6,
@@ -475,7 +475,7 @@
     }
    ],
    "army": "anat",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Null Sister",
     "max": 5,
@@ -556,7 +556,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Custodian Guard",
     "max": 6,
@@ -649,7 +649,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Sentinel Guard",
     "max": 6,
@@ -723,7 +723,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Needlespine Blaster",
     "Nemesii Blade",
@@ -734,7 +734,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Champion, Light)"
@@ -779,7 +780,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Neural shredder",
     "Poison blades",
@@ -791,7 +792,8 @@
     "Heedless",
     "Infiltrate (6)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Champion, Light)"
@@ -836,7 +838,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Animus speculum",
     "Psyk-out bombs"
@@ -850,7 +852,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Champion, Light)"
@@ -895,7 +898,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Executioner pistol",
     "Neuro-gauntlet",
@@ -909,7 +912,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Champion, Light)"
@@ -954,7 +958,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Two laspistols",
     "Sympatic dataspikes"
@@ -965,7 +969,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Light)"
@@ -1011,7 +1016,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Toxin ejector",
     "Poison globes",
@@ -1022,7 +1027,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Champion, Light)"
@@ -1067,7 +1073,7 @@
     }
    ],
    "army": "assn",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Exitus rifle",
     "Exitus pistol",
@@ -1078,7 +1084,8 @@
     "Heedless",
     "Infiltrate (9)",
     "Move Through Cover",
-    "Shrouded (5+)"
+    "Shrouded (5+)",
+    "Nemesis"
    ],
    "types": [
     "Infantry (Light)"
@@ -1123,7 +1130,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Achillus dreadspear",
     "Two infernus incinerators",
@@ -1199,7 +1206,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Galatus warblade",
     "Gravis Praesidium Shield",
@@ -1257,7 +1264,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Spiculus missile launcher",
     "Smoke launchers"
@@ -1343,7 +1350,7 @@
     }
    ],
    "army": "anat",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Hull (Front) Mounted hellion heavy cannon array",
     "Two Centreline Mounted Vratine heavy missiles"
@@ -1395,7 +1402,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Turret Mounted twin Arachnus blaze cannon",
     "Hull (Front) Mounted twin lastrum bolt cannon"
@@ -1466,7 +1473,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Venatari",
     "max": 3,
@@ -1555,7 +1562,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "extra": {
     "model": "Gyrfalcon Agamatus",
     "max": 8,
@@ -1593,6 +1600,10 @@
       {
        "name": "Twin corvae las-pulser",
        "points": 10
+      },
+      {
+       "name": "Arachnus volley cannon",
+       "points": 10
       }
      ],
      "replaces": [
@@ -1629,7 +1640,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Centreline Mounted twin Iliastus accelerator fusil"
    ],
@@ -1702,7 +1713,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "variants": [
     {
      "name": "Caladius Annihilator Grav-tank",
@@ -1771,7 +1782,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Centreline Mounted twin Arachnus storm carronade",
     "Hull (Front) Mounted neutronium magna-cascade cannon",
@@ -1815,7 +1826,7 @@
     }
    ],
    "army": "cust",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "wargear": [
     "Centreline Mounted twin Arachnus blaze carronade",
     "Two Hull (Front) Mounted twin lastrum bolt cannon",
@@ -1835,6 +1846,274 @@
    "accessPoints": [
     "This Model has one Access Point on the Rear Facing."
    ]
+  },
+  {
+   "id": "lc-ephoroi-venatari-proconsul",
+   "name": "Ephoroi Venatari-Proconsul",
+   "lang": "en",
+   "role": "EM",
+   "points": 160,
+   "models": [
+    {
+     "name": "Ephoroi Venatari-Proconsul",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Ephoroi Venatari-Proconsul",
+     "stats": [
+      "14",
+      "6",
+      "7",
+      "5",
+      "5",
+      "3",
+      "5",
+      "3",
+      "10",
+      "10",
+      "9",
+      "9",
+      "3+",
+      "4+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Kinetic destroyer",
+    "Kinetic destroyer",
+    "Misericordia"
+   ],
+   "rules": [
+    "Bulky (3)",
+    "Deep Strike",
+    "Ephoroi Excelsis",
+    "Eternal Warrior (1)",
+    "Firestorm",
+    "Firing Protocols (2)",
+    "Outflank",
+    "Vanguard (3)"
+   ],
+   "types": [
+    "Infantry (Command, Antigrav, Light)"
+   ],
+   "traits": [
+    "Loyalist",
+    "Legio Custodes",
+    "The Sodality"
+   ],
+   "army": "cust",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "This Model may have one kinetic destroyer exchanged for one vaultsword for +15 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Vaultsword",
+       "points": 15
+      }
+     ],
+     "replaces": [
+      "Kinetic destroyer"
+     ]
+    },
+    {
+     "text": "This Model may have a neutronium cascade mine selected for it for +10 Points.",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Neutronium cascade mine",
+       "points": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lc-hykanatoi-proconsul-delegate",
+   "name": "Hykanatoi Proconsul-Delegate",
+   "lang": "en",
+   "role": "EM",
+   "points": 80,
+   "models": [
+    {
+     "name": "Hykanatoi Proconsul-Delegate",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Hykanatoi Proconsul-Delegate",
+     "stats": [
+      "8",
+      "5",
+      "5",
+      "5",
+      "5",
+      "2",
+      "5",
+      "3",
+      "10",
+      "10",
+      "9",
+      "9",
+      "2+",
+      "6+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Sentinel warblade",
+    "Misericordia"
+   ],
+   "rules": [
+    "Bulky (2)",
+    "Eternal Warrior (1)",
+    "Hykanatoi Excelsis",
+    "Lightning Blows",
+    "Vanguard (3)"
+   ],
+   "types": [
+    "Infantry (Command)"
+   ],
+   "traits": [
+    "Loyalist",
+    "Legio Custodes",
+    "The Sodality"
+   ],
+   "army": "cust",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "options": [
+    {
+     "text": "This Model may have its sentinel warblade exchanged for one of the following:",
+     "max": 1,
+     "choices": [
+      {
+       "name": "Sentinel warblade and praesidium shield",
+       "points": 5,
+       "gives": [
+        "Sentinel warblade",
+        "Praesidium Shield"
+       ]
+      },
+      {
+       "name": "Guardian spear",
+       "points": 10
+      }
+     ],
+     "replaces": [
+      "Sentinel warblade"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lc-adjutorum-sodality",
+   "name": "Adjutorum Sodality",
+   "lang": "en",
+   "role": "SU",
+   "points": 275,
+   "models": [
+    {
+     "name": "Vestarios",
+     "count": 1
+    },
+    {
+     "name": "Signifer",
+     "count": 1
+    },
+    {
+     "name": "Blade Champion",
+     "count": 1
+    }
+   ],
+   "profiles": [
+    {
+     "name": "Vestarios",
+     "stats": [
+      "8",
+      "5",
+      "5",
+      "5",
+      "5",
+      "2",
+      "5",
+      "3",
+      "10",
+      "10",
+      "9",
+      "9",
+      "2+",
+      "5+"
+     ]
+    },
+    {
+     "name": "Signifer",
+     "stats": [
+      "8",
+      "5",
+      "5",
+      "5",
+      "5",
+      "3",
+      "5",
+      "3",
+      "10",
+      "10",
+      "8",
+      "8",
+      "2+",
+      "5+"
+     ]
+    },
+    {
+     "name": "Blade Champion",
+     "stats": [
+      "8",
+      "6",
+      "5",
+      "5",
+      "5",
+      "2",
+      "5",
+      "3",
+      "10",
+      "10",
+      "8",
+      "8",
+      "2+",
+      "5+"
+     ]
+    }
+   ],
+   "wargear": [
+    "Misericordia",
+    "Vestarios : Guardian spear",
+    "Signifer : Sentinel warblade",
+    "Signifer : Imperatoris vexilla",
+    "Blade Champion : Vaultsword"
+   ],
+   "rules": [
+    "Bulky (2)",
+    "Eternal Warrior (1)",
+    "Lightning Blows",
+    "Vanguard (2)",
+    "Promulgation"
+   ],
+   "types": [
+    "Vestarios: Infantry (Sergeant)",
+    "Signifer: Infantry",
+    "Blade Champion: Infantry (Champion)"
+   ],
+   "traits": [
+    "Loyalist",
+    "Legio Custodes"
+   ],
+   "army": "cust",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "limit": 1
   }
  ],
  "detachments": [
@@ -1853,7 +2132,7 @@
     }
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "note": "Only Units entirely composed of Models with the Legio Custodes Trait may be selected to fill Force Organisation Slots in these Detachments."
   },
   {
@@ -1874,7 +2153,7 @@
     }
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "note": "Only Units entirely composed of Models with the Legio Custodes Trait may be selected to fill Force Organisation Slots in these Detachments."
   },
   {
@@ -1892,7 +2171,7 @@
     }
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "note": "Only Units entirely composed of Models with the Legio Custodes Trait may be selected to fill Force Organisation Slots in these Detachments."
   },
   {
@@ -1910,7 +2189,7 @@
     }
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "note": "Only Units entirely composed of Models with the Legio Custodes Trait may be selected to fill Force Organisation Slots in these Detachments."
   },
   {
@@ -1931,8 +2210,152 @@
     }
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "note": "Only Units entirely composed of Models with the Legio Custodes Trait may be selected to fill Force Organisation Slots in these Detachments."
   }
- ]
+ ],
+ "weapons": [
+  {
+   "name": "Vaultsword",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "+1",
+    "+2",
+    "S",
+    "2",
+    "1",
+    "Duellist's Edge (1), Precision (4+)",
+    "Power"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  {
+   "name": "Arachnus volley cannon - Burst fire",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "24",
+    "3",
+    "5",
+    "3",
+    "1",
+    "-",
+    "Las"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Arachnus volley cannon - Concentrated fire",
+   "kind": "tir",
+   "heads": [
+    "R",
+    "FP",
+    "RS",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "36",
+    "1",
+    "8",
+    "2",
+    "2",
+    "Armourbane",
+    "Las"
+   ],
+   "lang": "en",
+   "source": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  {
+   "name": "Misericordia",
+   "kind": "melee",
+   "heads": [
+    "IM",
+    "AM",
+    "SM",
+    "AP",
+    "D",
+    "Special Rules",
+    "Traits"
+   ],
+   "values": [
+    "I",
+    "1",
+    "S",
+    "3",
+    "*",
+    "Precision (2+), Breaching (5+)",
+    "Power"
+   ],
+   "lang": "en",
+   "source": "Legacies of the Age of Darkness: Talons of the Emperor (EN)"
+  }
+ ],
+ "rules": {
+  "Ephoroi Excelsis": {
+   "summary": "When a Venatari Sodality Unit is joined in Reserves by a Model with this rule, the Controlling Player may have that Unit's Reserves Test succeed automatically.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Hykanatoi Excelsis": {
+   "summary": "Magisterium vexillas in this Model's Unit have a 10\" range; when a Custodian Guard or Sentinel Guard Sodality is joined by this Model, each magisterium vexilla in it counts enemy distances as 2\" shorter for its effect.",
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+  },
+  "Imperatoris vexilla": {
+   "summary": "Once per Battle, start of the Controlling Player's Victory Sub-Phase: a Unit with this vexilla Controlling/Contesting an Objective (or would but for being Locked in Combat) scores it immediately, ignoring Vanguard (X); that Objective cannot be scored again this Sub-Phase and its Value becomes 1 until the end of the Battle.",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Promulgation": {
+   "summary": "Start of the Controlling Player's turn: for each Unit with this rule, make a Cool or Leadership Check; each pass removes one Tactical Status from every Model of one friendly Unit containing a magisterium vexilla (Cool: Pinned/Stunned/Suppressed; Leadership: Routed).",
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+  },
+  "Misericordia": {
+   "summary": "Blade of Mercy: when an enemy Unit Falls Back from combat, the Misericordia's Damage equals the number of Models with a Misericordia in the Unit making the attack.",
+   "ref": "Legacies of the Age of Darkness: Talons of the Emperor (EN)"
+  },
+  "Arae-Shrike": {
+   "summary": "The Model gains Deep Strike and can pass it on to a Unit it joins; it can also impose -1 on the opponent’s first Reserves Test of a later turn.",
+   "ref": "Liber Custodes (EN)"
+  },
+  "Nemesii grenades": {
+   "summary": "Charges against this Unit when it is not Locked in Combat are always Disordered, and the charging Unit counts as moving through Dangerous Terrain.",
+   "ref": "Liber Custodes (EN)"
+  },
+  "Praesidium Shield": {
+   "summary": "Grants a 5+ Invulnerable Save and the Shield Trait.",
+   "ref": "Liber Custodes (EN)"
+  },
+  "Tarsus buckler": {
+   "summary": "-1 to the Strength of Volley Attacks and Overwatch when resolving Wound Tests against this Unit.",
+   "ref": "Liber Custodes (EN)"
+  },
+  "Eclipse shield": {
+   "summary": "After this Model suffers a Penetrating Hit, it gains a 5+ Shrouded Damage Mitigation Roll against Shooting Attacks.",
+   "ref": "Liber Custodes (EN)"
+  },
+  "Magisterium vexilla": {
+   "summary": "Enemy Units within 8\" must pass a Leadership Check to score Objectives, or they score only 1 Victory Point.",
+   "ref": "Liber Custodes (EN)"
+  }
+ }
 }

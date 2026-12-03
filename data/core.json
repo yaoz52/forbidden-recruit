@@ -1,5 +1,5 @@
 {
- "version": "2026.11-r",
+ "version": "2026.11-s",
  "_doc": "Règles communes de sélection d'armée (Livre de Règles V3, p. 278-291). Modifiez ce fichier après une FAQ : l'application relit tout d'ici.",
  "bookFiles": [
   "legiones-astartes.json",
@@ -20,6 +20,7 @@
   "fortifications.json",
   "zone-mortalis.json",
   "journal-tactica.json",
+  "jt-daemons.json",
   "i18n-en.json"
  ],
  "factions": [
@@ -247,7 +248,7 @@
     "Sacrifiable (1)"
    ],
    "text": "Tactical Squad or Despoiler Squad only: all Models in the Unit gain the Concealed Positions and Expendable (1) Special Rules.",
-   "ref": "Liber Astartes, Wahapedia (EN)"
+   "ref": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)"
   },
   {
    "id": "q-senechal",
@@ -943,6 +944,76 @@
    },
    "text": "Add three additional slots of the Support Battlefield Role to the Detachment that includes the Prime Slot with this Prime Advantage. These Force Organisation Slots may only be filled by Units selected from the Divisio Assassinorum Army List. This Prime Advantage may only be selected for a single Force Organisation Slot in an Army’s Primary Detachment.",
    "ref": "Liber Custodes"
+  },
+  {
+   "id": "vagus-battlefield-orphans",
+   "name": "Battlefield Orphans",
+   "lang": "en",
+   "onlyDetTypes": [
+    "cohorts-vagus"
+   ],
+   "text": "Prime Unit gains Cortex Corruption and Expendable (1) and must start in Reserves; on deployment +1 WS and BS (max 4) and -1 T; removed as casualties at the end of the last Battle Turn.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "id": "vagus-corrupted-programming",
+   "name": "Corrupted Programming",
+   "lang": "en",
+   "onlyDetTypes": [
+    "cohorts-vagus"
+   ],
+   "text": "Prime Unit gains Cortex Corruption, Expendable (1), Fear (1), Explodes (4+); suffers Cybertheurgic Feedback if not locked in combat and no Charge declared in a Charge Sub-Phase.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "id": "vagus-malign-influence",
+   "name": "Malign Influence",
+   "lang": "en",
+   "onlyDetTypes": [
+    "cohorts-vagus"
+   ],
+   "text": "Prime Unit gains Hatred (non-Automata), Expendable (1), Cortex Corruption; may shoot friendly Units (all weapons, no VP, no Reaction); Cybertheurgic Feedback in End Phase if it made no attack this turn.",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "id": "vagus-misplaced-reinforcements",
+   "name": "Misplaced Reinforcements",
+   "lang": "en",
+   "onlyDetTypes": [
+    "cohorts-vagus"
+   ],
+   "text": "Prime Unit gains Cortex Corruption, Expendable (1), Infiltrate (9) (mandatory, else Reserves); -1 W if deployed >12\" from enemies; WS/BS start at 2 and rise by 1 each Start Phase (max 4).",
+   "ref": "Journal Tactica: The Battle of Tallarn – Part One (EN)"
+  },
+  {
+   "id": "zm-teleport-transponders",
+   "name": "Teleport Transponders",
+   "lang": "en",
+   "text": "Zone Mortalis only; not for a High Command Slot. Every Model in the Unit filling the Prime Slot gains Deep Strike (lets it use the Teleport Strike Reserves stratagem).",
+   "ref": "Journal Tactica: Zone Mortalis (EN)",
+   "mode": "zm"
+  },
+  {
+   "id": "we-butcher-surgeon",
+   "name": "Butcher-Surgeon",
+   "faction": "World Eaters",
+   "army": "la",
+   "lang": "en",
+   "legacy": true,
+   "source": "The Legiones Inductii – Legacies v1.1 (EN)",
+   "ref": "The Legiones Inductii – Legacies v1.1 (EN) p. 13",
+   "needsUnitIds": [
+    "apothicaire"
+   ],
+   "effects": [
+    {
+     "addRules": [
+      "Fous Furieux",
+      "Exhortation of Butchery"
+     ]
+    }
+   ],
+   "text": "Apothecary Unit made only of World Eaters Models in a Prime slot: all its Models gain the Ravening Madmen (Fous Furieux) and Exhortation of Butchery Special Rules."
   }
  ],
  "detachments": [
@@ -2383,11 +2454,11 @@
   },
   "Close Order": {
    "summary": "Augmente la valeur de Line (X) des figurines Infantry Tercio amies proches.",
-   "ref": "Liber Auxilia (PDF p. 15)"
+   "ref": "Liber Auxilia (EN)"
   },
   "Independent Fire": {
    "summary": "Tire sur plusieurs cibles à pleine CT.",
-   "ref": "Liber Auxilia (PDF p. 34)"
+   "ref": "Liber Auxilia (EN)"
   },
   "Tir Indépendant": {
    "summary": "Tire sur plusieurs cibles à pleine CT.",
@@ -2395,11 +2466,11 @@
   },
   "Rapier Section": {
    "summary": "Contre cette unité, l'Endurance utilisée dépend de qui est visé : les porteurs au tir, les servants au corps à corps.",
-   "ref": "Liber Auxilia (PDF p. 26)"
+   "ref": "Liber Auxilia (EN)"
   },
   "Hold the Line": {
    "summary": "Les figurines Veletaris Tercio Vanguard proches gagnent Insensible à la Douleur (5+) contre les tirs de Réaction et de Volée.",
-   "ref": "Liber Auxilia (PDF p. 16)"
+   "ref": "Liber Auxilia (EN)"
   },
   "Structure Renforcée": {
    "summary": "Réduit les Dégâts subis de la plupart des armes.",
@@ -2605,7 +2676,7 @@
   },
   "Bitter Duty": {
    "summary": "Models with this Special Rule may not join Units that do not also have this Special Rule.",
-   "ref": "Liber Auxilia (Charonite Ogryn Section) — texte EN relevé sur wahapedia.ru"
+   "ref": "Liber Auxilia (EN), Charonite Ogryn Section"
   },
   "Sire des Dark Angels": {
    "summary": "Si au moins quatre cases Troupes du Détachement Principal sont occupées par des unités dont au moins une Escouade Tactique, une Escouade d'Assaut et une Escouade Brécheuse, toutes ses cases Troupes deviennent Principales (calculé automatiquement par le builder). Bonus aux Escadrons de Motards et de Motojets Scimitar de l'armée (Jets de Réserves)."
@@ -3025,7 +3096,7 @@
    "ref": "Conclaves Skitarii p. 4"
   },
   "Maréchal Élu": {
-   "summary": "Réaction Avancée (1 point, une fois par bataille) quand un Maréchal ami tombe à 0 PV : en Phase de Fin, un Ordinator devient État-major avec +1 CC, A et Cd.",
+   "summary": "Réaction Avancée (1 point, une fois par bataille) quand un Maréchal ami tombe à 0 PV : en Phase de Fin, un Ordinator devient État-major avec +1 CC, A et Cd. Le joueur peut aussi donner Icône d'Autorité à une Arme de Mêlée de l'Ordinator promu.",
    "ref": "Conclaves Skitarii p. 3"
   },
   "Bound in Blood": {
@@ -3090,7 +3161,151 @@
   },
   "Concealed Positions": {
    "summary": "A Unit made only of Models with this rule can use the Concealed Ambush Advanced Reaction (1 Reaction point): arrive from Reserves within 6\" of an enemy Unit that just ended a Move, outside the enemy Deployment Zone and at least 5\" from enemy Models.",
-   "ref": "Wahapedia (EN)"
+   "ref": "Journal Tactica : The Isstvan V Dropsite Massacre – Part One (EN)"
+  },
+  "Décurion Magna": {
+   "summary": "Amélioration Legiones Decurion : la Figurine gagne un réseau de commandement Incursor. Elle peut faire les Réactions de Riposte et de Contre-charge contre n'importe quelle Unité et a Autoréparation (4+) tant qu'elle est Neutralisée ou Sonnée. Une seule amélioration Decurion par Unité.",
+   "ref": "Journal Tactica: Mailed Fist (EN)"
+  },
+  "Artificia Kill-switch": {
+   "summary": "Dark Angels wargear: in the Effects Sub-Phase of any End Phase, the bearer may inflict D6+2 unsaved Wounds on one friendly Artificia Model within 12\" (Explodes (X) triggers automatically if it dies); no Victory Points are scored for a Model destroyed this way.",
+   "ref": "Legacies of the Age of Darkness v1.1 (EN) p. 83"
+  },
+  "Exhortation of Butchery": {
+   "summary": "At the start of its Charge Sub-Phase, a Unit containing a Model with this rule may choose to become Lost to the Nails (Livrée aux Clous).",
+   "ref": "The Legiones Inductii – Legacies v1.1 (EN) p. 13"
+  },
+  "L'Engramme d'Autorité": {
+   "summary": "Bénéfice d'Arcane Archimandrite (Archimagos, Magos ou Technoprêtre) : +1 en Commandement et en Sang-froid de base ; rejoint une unité d'une autre Faction sans pénalité et compte comme ayant le même Trait Mechanicum pour Comptrôleur (X).",
+   "ref": "Liber Mechanicum p. 45"
+  },
+  "Le Deus Machina": {
+   "summary": "Bénéfice d'Arcane Cybernetica : une unité comprenant un Archimagos, Magos ou Technoprêtre Cybernetica et au moins un Automate peut Contrôler ou Contester un Objectif.",
+   "ref": "Liber Mechanicum p. 46"
+  },
+  "Une Servitude Sans Fin": {
+   "summary": "Bénéfice d'Arcane Lacrymaerta : Guerrier-artisan (X) peut aussi rendre des PV à l'Infanterie, et l'option Réassembler ajoute X Technoserfs à son Cénacle de Technoserfs (une fois par Tour, même au-delà de l'effectif maximum).",
+   "ref": "Liber Mechanicum p. 47"
+  },
+  "La Force des Âges": {
+   "summary": "Bénéfice d'Arcane Myrmidax : +1 PV de base, Méditation Martiale, Avance Implacable, Massif (3) (ou +3 à un Massif (X) existant) et Sous-type Lourd ; Sous-type Champion s'il n'est pas État-major.",
+   "ref": "Liber Mechanicum p. 48"
+  },
+  "Protecteur de Fer": {
+   "summary": "Bénéfice d'Arcane Macrotek : un Véhicule ami non Super-lourd à 3\" (un seul, désigné à chaque Phase ; pas les Figurines embarquées) gagne une Sauvegarde Invulnérable de 6+.",
+   "ref": "Liber Mechanicum p. 50"
+  },
+  "Brise-muraille": {
+   "summary": "Bénéfice d'Arcane Reductor : les attaques de son unité contre un Bâtiment, une Fortification ou un Véhicule À l'Arrêt ont +1 en Force, et la cible ne peut pas déclarer Mur de Boucliers! contre ses tirs.",
+   "ref": "Liber Mechanicum p. 51"
+  },
+  "La Voie du Myrmidon": {
+   "summary": "Posture Myrmidax : un dé de plus au Jet de Concentration, en défaussant le plus haut ; à l'Étape de Frappe, la Figurine tire d'abord avec une arme de tir (sans Explosion, Souffle ni Barrage) sur son adversaire en Défi, toujours considéré à portée et en vue.",
+   "ref": "Liber Mechanicum p. 48"
+  },
+  "Pouvoir de l'Esprit de la Machine": {
+   "summary": "Posture Malagra : Test d'Intelligence avant le Jet de Concentration ; réussi, la valeur X de Guerrier-artisan (X) se répartit en bonus de CC, F, A ou I (+2 maximum chacune) jusqu'à la fin de ses attaques, puis la Figurine subit une Rétroaction Cyberthéurgique.",
+   "ref": "Liber Mechanicum p. 49"
+  },
+  "Statuts Cyberthéurgiques": {
+   "summary": "Appliqués par les Rites Cyberthéurgiques : fonctionnent comme des Statuts Tactiques mais sans leurs effets généraux ; ne se retirent ni par Test ni par Rétablir (Guerrier-artisan) ; les Automates peuvent les recevoir ; En Déroute les retire tous.",
+   "ref": "Liber Mechanicum p. 55"
+  },
+  "Statut Cyberthéurgique – Accélérer": {
+   "summary": "Orthodoxe : +1 en Mouvement et en Initiative (+3 en Mouvement sans Initiative) ; sans effet si le Mouvement de base est 0 ou « - ».",
+   "ref": "Liber Mechanicum p. 55"
+  },
+  "Statut Cyberthéurgique – Fortifier": {
+   "summary": "Orthodoxe : +1 en Force et en Endurance ; un Véhicule gagne à la place +1 de Blindage sur une Face au choix (14 maximum).",
+   "ref": "Liber Mechanicum p. 55"
+  },
+  "Statut Cyberthéurgique – Guider": {
+   "summary": "Orthodoxe : +1 en Capacité de Tir et en Capacité de Combat ; sans effet si l'une d'elles est de 0 de base.",
+   "ref": "Liber Mechanicum p. 55"
+  },
+  "Statut Cyberthéurgique – Négation": {
+   "summary": "Hétérodoxe : ni bonus ni malus, mais retire tous les autres Statuts Cyberthéurgiques de l'unité, qui subit une Rétroaction Cyberthéurgique ; un nouveau Statut reçu ensuite est annulé, Négation est retiré et l'unité subit une nouvelle Rétroaction.",
+   "ref": "Liber Mechanicum p. 64"
+  },
+  "Contemptuous Volley": {
+   "summary": "Solar Auxilia Gambit: in a Challenge, the Model makes one Shooting Attack with a Pistol at its opponent; if the opponent survives, no Focus Roll is made and the Opposing Player gains Challenge Advantage.",
+   "ref": "Liber Auxilia (EN) p. 106"
+  },
+  "Calibanite Jaegers": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Dark Angels. Gains the Bring It Down! Advanced Reaction; Solar Auxilia Units may never declare Fix Bayonets!.",
+   "ref": "Liber Auxilia (EN) p. 50"
+  },
+  "Archite Palatines": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Emperor's Children. Gains the Redouble Advanced Reaction; Solar Auxilia Units may never declare Fire Support!.",
+   "ref": "Liber Auxilia (EN) p. 52"
+  },
+  "Selucid Thorakites": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Iron Warriors. Gains the Weather the Storm Advanced Reaction; Solar Auxilia Units may never declare Evade.",
+   "ref": "Liber Auxilia (EN) p. 54"
+  },
+  "Chogorian Limitanei": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than White Scars. Gains the Chosen Ground Advanced Reaction; Solar Auxilia Units may never declare Fire Support!.",
+   "ref": "Liber Auxilia (EN) p. 56"
+  },
+  "Fenrisian Kaerls": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Space Wolves. Gains the Hunter's Strike Advanced Reaction; Solar Auxilia Units may never declare Fire Support!.",
+   "ref": "Liber Auxilia (EN) p. 58"
+  },
+  "Inwit Phalangites": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Imperial Fists. Gains the Steadfast Bulwark Advanced Reaction; Solar Auxilia Units may never declare Reposition.",
+   "ref": "Liber Auxilia (EN) p. 60"
+  },
+  "Nostraman Damnatii": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Night Lords. Gains the Combat Haze Advanced Reaction; Solar Auxilia Units may never declare Fix Bayonets!.",
+   "ref": "Liber Auxilia (EN) p. 62"
+  },
+  "Saiphan Elevatii": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Blood Angels. Gains the Counter-assault Advanced Reaction; Solar Auxilia Units may never declare Reposition.",
+   "ref": "Liber Auxilia (EN) p. 64"
+  },
+  "Medusan Chainshroud": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Iron Hands. Gains the Cerebral Augments Advanced Reaction; Solar Auxilia Units may never declare Evade.",
+   "ref": "Liber Auxilia (EN) p. 66"
+  },
+  "Nagrakal Thraexii": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than World Eaters. Gains the Butcher's Due Advanced Reaction; Solar Auxilia Units may never declare Fire Support!.",
+   "ref": "Liber Auxilia (EN) p. 68"
+  },
+  "Ultramar High Guard": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Ultramarines. Gains the Combined Arms Advanced Reaction; Solar Auxilia Units may never declare Reposition.",
+   "ref": "Liber Auxilia (EN) p. 70"
+  },
+  "Barbaran Ambaxtoi": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Death Guard. Gains the Outlast Advanced Reaction; Solar Auxilia Units may never declare Reposition.",
+   "ref": "Liber Auxilia (EN) p. 72"
+  },
+  "Prosperine Spireguard": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Thousand Sons. Gains the Psy-shock Advanced Reaction; Solar Auxilia Units may never declare Form Ranks!.",
+   "ref": "Liber Auxilia (EN) p. 74"
+  },
+  "Cthonian Headhunters": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Sons of Horus. Gains the Warmaster's Spite Advanced Reaction; Solar Auxilia Units may never declare Form Ranks!.",
+   "ref": "Liber Auxilia (EN) p. 76"
+  },
+  "Colchisian Torquatii": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Word Bearers. Gains the Undying Fanaticism Advanced Reaction; Solar Auxilia Units may never declare Evade.",
+   "ref": "Liber Auxilia (EN) p. 78"
+  },
+  "Proximan Sacramentii": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Salamanders. Gains the Dutiful Endurance Advanced Reaction; Solar Auxilia Units may never declare Evade.",
+   "ref": "Liber Auxilia (EN) p. 80"
+  },
+  "Therion Velites": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Raven Guard. Gains the Displacement Advanced Reaction; Solar Auxilia Units may never declare Form Ranks!.",
+   "ref": "Liber Auxilia (EN) p. 82"
+  },
+  "Sparatoi Vindicta": {
+   "summary": "Legiones Auxilia Designation (Solar Auxilia, one per Army, combinable with a Cohort Doctrine): only if the Primary Detachment has no Legiones Astartes Models other than Alpha Legion. Gains the Diversion Advanced Reaction; Solar Auxilia Units may never declare Form Ranks!.",
+   "ref": "Liber Auxilia (EN) p. 84"
+  },
+  "Nemesis": {
+   "summary": "Divisio Tactica (Divisio Assassinorum, not Vehicles): Shooting Attacks against these Models are Snap Shots unless they are the closest enemy target; no effect on Volley Attacks or Precision (X).",
+   "ref": "Talons of the Emperor – Legacies v1.1 (EN) p. 37"
   }
  },
  "modes": [
@@ -3329,6 +3544,37 @@
    "name": "Iron Pattern Cohort",
    "bonusDet": null,
    "text": "Iron over Flesh : toutes les Lasrifle Sections gagnent Expendable (1). Donne accès au détachement Iron Tercio (unités du Liber Mechanicum)."
+  },
+  {
+   "id": "oblitum",
+   "army": "aux",
+   "name": "Oblitum Pattern Cohort",
+   "allegiance": "Loyaliste",
+   "bonusDet": null,
+   "freeDet": {
+    "det": "helot-tercio",
+    "per": "tercio-veletaris"
+   },
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "text": "Psycho-Conditioned : les Figurines de la Cohorte ignorent les modificateurs négatifs de Commandement. Imperial Writ : la Cohorte peut former un Détachement Allié d'une armée Legio Custodes. Chaque Veletaris Tercio ouvre un Helot Tercio sans utiliser de case État-major."
+  },
+  {
+   "id": "fateweaver",
+   "army": "aux",
+   "name": "Fateweaver Cohort",
+   "allegiance": "Renégat",
+   "bonusDet": null,
+   "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)",
+   "text": "Servants of the Empyrean : sauvegarde invulnérable 6+ contre les armes psychiques et les Périls du Warp, et Trait Tzeentch. Donne accès au détachement Ætheric Incursion Tercio (unités Tzeentch de la liste des Démons)."
+  },
+  {
+   "id": "sublime",
+   "army": "aux",
+   "name": "Sublime Cohort",
+   "allegiance": "Renégat",
+   "bonusDet": null,
+   "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)",
+   "text": "Disciples of Pain : les Figurines gagnent Rapide (1) et le Trait Slaanesh ; les Figurines État-major deviennent Psykers et connaissent la discipline Enraptura."
   }
  ],
  "ruleAliases": {
@@ -3587,7 +3833,7 @@
    "faction": "Legio Custodes",
    "name": "Legio Custodes",
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "tactica": "Only In Death",
    "tacticaText": "Units which only contain Models with this Special Rule become Stunned instead of Routed in Combat and cannot Fall Back or Disengage from a Combat (Antigrav Units may still Disengage).",
    "notes": [
@@ -3601,11 +3847,24 @@
    "faction": "Anathema Psykana",
    "name": "Anathema Psykana",
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "tactica": "Anathema",
    "tacticaText": "Models with this Special Rule ignore the effects of Psychic Abilities and Psychic Weapons and can only be wounded by a Weapon with the Psychic or Immaterial Trait on a 5+.",
    "notes": [
     "Additional Reaction Point: if the Primary Detachment is from the Anathema Psykana Army List and contains any Units with the Investigatus-Militant Trait."
+   ]
+  },
+  {
+   "id": "assn",
+   "faction": "Divisio Assassinorum",
+   "name": "Divisio Assassinorum",
+   "lang": "en",
+   "source": "Talons of the Emperor – Legacies v1.1 (EN)",
+   "tactica": "Nemesis",
+   "tacticaText": "Shooting Attacks against a Model with this rule are Snap Shots unless it is the closest enemy Model (a Unit made only of such Models: unless it is the closest enemy Unit). No effect on Volley Attacks or Precision (X) attacks.",
+   "notes": [
+    "Applies to all Divisio Assassinorum Models except Vehicles.",
+    "Advanced Reaction: Tactical Displacement."
    ]
   }
  ],
@@ -5179,7 +5438,8 @@
   "Siege Breaker": "Briseur de Siège",
   "Esoterist": "Ésotériste",
   "Iron Father": "Révérend de Fer",
-  "Warsmith": "Forgeguerre"
+  "Warsmith": "Forgeguerre",
+  "Mortificator": "Mortificator"
  },
  "weapons": [
   {
@@ -13457,126 +13717,6 @@
    "lang": "en"
   },
   {
-   "name": "canister launcher Tyrhenius nerve",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "24",
-    "1",
-    "6",
-    "4",
-    "1",
-    "Blast (3\"), Barrage (2), Pinning (3), Poisoned (2+), Phage (T)",
-    "Rad"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "induction shredder Magaron atomantic",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "18",
-    "10",
-    "1",
-    "-",
-    "1",
-    "Poisoned (2+), Panic (1)",
-    "Assault"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "pulse cannon Cytheron graviton",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "24",
-    "3",
-    "8",
-    "2",
-    "1",
-    "Armourbane, Shock (Suppressed)",
-    "Assault"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "flux projector Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "7",
-    "4",
-    "2",
-    "Template, Breaching (5+), Shock (Pinned), Assault, Pinning (3)",
-    "Graviton"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Irad cleanser Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "2",
-    "5",
-    "1",
-    "Template, Phage (T), Poisoned (2+), Panic (1)",
-    "Rad"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Excindio claws",
    "kind": "melee",
    "heads": [
@@ -13596,30 +13736,6 @@
     "2",
     "Breaching (5+), Reaping Blow (2)",
     "Power"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Needle pistol Enigmatus Missile Launcher Derived from the patterns of assault missile launchers as used by various other specialist clades wthin the Legions, the Enigmatus missile launcher has particular modifications to better serve the role of its primary users, including specific changes to the ammunition feeds in order to accommodate projectiles with esoteric payloads.",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "12",
-    "2",
-    "2",
-    "-",
-    "1",
-    "Poisoned (3+), Pistol, Pinning (1)",
-    "Assault, Needle"
    ],
    "source": "Legacies of the Age of Darkness v1.1 (EN)",
    "lang": "en"
@@ -13961,7 +14077,7 @@
    "lang": "en"
   },
   {
-   "name": "Lidless stare Template 1",
+   "name": "Lidless stare",
    "kind": "tir",
    "heads": [
     "R",
@@ -13973,8 +14089,8 @@
     "Traits"
    ],
    "values": [
-    "",
-    "",
+    "Template",
+    "1",
     "2",
     "3",
     "1",
@@ -14181,30 +14297,6 @@
    "lang": "en"
   },
   {
-   "name": "Twin earthshaker cannon 240",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "2",
-    "5",
-    "4",
-    "2",
-    "Ordnance (RS), Blast (5\"), Barrage (2), Breaching (6+), Pinning (1)",
-    "-"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Twin vanquisher cannon",
    "kind": "tir",
    "heads": [
@@ -14224,30 +14316,6 @@
     "3",
     "Heavy (D), Critical Hit (6+)",
     "Auto"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Twin avenger bolt cannon 36",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "10",
-    "6",
-    "3",
-    "1",
-    "Suppressive (2)",
-    "Bolt"
    ],
    "source": "Legacies of the Age of Darkness v1.1 (EN)",
    "lang": "en"
@@ -14353,30 +14421,6 @@
    ]
   },
   {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Hellhammer cannon",
    "kind": "tir",
    "heads": [
@@ -14427,30 +14471,6 @@
     "Four Turret Mounted twin heavy bolters",
     "Hull (Rear) Mounted twin heavy bolter"
    ]
-  },
-  {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
   },
   {
    "name": "Tremor cannon",
@@ -14505,30 +14525,6 @@
    ]
   },
   {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Vulcan mega-bolter",
    "kind": "tir",
    "heads": [
@@ -14581,30 +14577,6 @@
    ]
   },
   {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Twin heavy bolter",
    "kind": "tir",
    "heads": [
@@ -14631,30 +14603,6 @@
     "Four Turret Mounted twin heavy bolters",
     "Hull (Rear) Mounted twin heavy bolter"
    ]
-  },
-  {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
   },
   {
    "name": "Volcano cannon",
@@ -14709,54 +14657,6 @@
    ]
   },
   {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Stormsword siege cannon 18",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "1",
-    "12",
-    "3",
-    "6",
-    "Blast (5\"), Ordnance (R), Stun (2)",
-    "-"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Twin heavy bolter",
    "kind": "tir",
    "heads": [
@@ -14783,30 +14683,6 @@
     "Four Turret Mounted twin heavy bolters",
     "Hull (Rear) Mounted twin heavy bolter"
    ]
-  },
-  {
-   "name": "Twin heavy flamer Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2)",
-    "Flame"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
   },
   {
    "name": "Macro-bomb cluster",
@@ -14881,54 +14757,6 @@
     "8",
     "4",
     "2",
-    "Breaching (6+)",
-    "Auto"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Twin heavy bolter Twin rotary defence",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "36",
-    "6",
-    "5",
-    "4",
-    "1",
-    "-",
-    "Bolt"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "cannon",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "36",
-    "6",
-    "5",
-    "4",
-    "1",
     "Breaching (6+)",
     "Auto"
    ],
@@ -15156,30 +14984,6 @@
    "lang": "en"
   },
   {
-   "name": "Twin irad-cleansers Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "2",
-    "5",
-    "2",
-    "Template, Phage (T), Poisoned (2+), Panic (1) Rad",
-    ""
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
    "name": "Graviton imploder",
    "kind": "tir",
    "heads": [
@@ -15231,102 +15035,6 @@
     "Three Hull (Left) Mounted lascannon",
     "Three Hull (Right) Mounted lascannon"
    ]
-  },
-  {
-   "name": "Ordinatus volkite culverin 45 Strategic Weapons Sonic destructor",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "3",
-    "6",
-    "5",
-    "1",
-    "Heavy (FP), Deflagrate (6)",
-    "Volkite, Tactical"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Ordinatus volkite culverin 45 Strategic Weapons",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "3",
-    "6",
-    "5",
-    "1",
-    "Heavy (FP), Deflagrate (6)",
-    "Volkite, Tactical"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Belicosa volcano cannon 150",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "1",
-    "13",
-    "2",
-    "12",
-    "Blast (3\"), Macro-auspex",
-    "Las, Strategic"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Ordinatus volkite culverin 45 Strategic Weapons",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "3",
-    "6",
-    "5",
-    "1",
-    "Heavy (FP), Deflagrate (6)",
-    "Volkite, Tactical"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
   },
   {
    "name": "Seismic macro-drill",
@@ -15423,30 +15131,6 @@
     "1",
     "Heavy (FP), Weapons Array",
     "Bolt"
-   ],
-   "source": "Legacies of the Age of Darkness v1.1 (EN)",
-   "lang": "en"
-  },
-  {
-   "name": "Heavy flamer array Template 1",
-   "kind": "tir",
-   "heads": [
-    "R",
-    "FP",
-    "RS",
-    "AP",
-    "D",
-    "Special Rules",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "",
-    "5",
-    "4",
-    "1",
-    "Template, Panic (2), Weapons Array",
-    "Flame"
    ],
    "source": "Legacies of the Age of Darkness v1.1 (EN)",
    "lang": "en"
@@ -16005,30 +15689,6 @@
     "1",
     "Déflagration (6)",
     "Volkite"
-   ],
-   "source": "Conclaves Skitarii v1.0 (FR)",
-   "lang": "fr"
-  },
-  {
-   "name": "Canon à bolts Mauler jum. 24",
-   "kind": "tir",
-   "heads": [
-    "P",
-    "PF",
-    "FT",
-    "PA",
-    "D",
-    "Règles Spéciales",
-    "Traits"
-   ],
-   "values": [
-    "",
-    "6",
-    "6",
-    "4",
-    "1",
-    "Lacération (4+), Fixation (2)",
-    "Bolts"
    ],
    "source": "Conclaves Skitarii v1.0 (FR)",
    "lang": "fr"
@@ -26033,7 +25693,7 @@
     "Sword of the Order"
    ],
    "lang": "en",
-   "source": "Wahapedia – Horus Heresy 3e éd. (consulté le 14 nov. 2026)"
+   "source": "Legacies of the Age of Darkness v1.1 (EN)"
   },
   {
    "name": "Plasma caster - Sustained fire",
@@ -26057,7 +25717,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia – Horus Heresy 3e éd. (consulté le 14 nov. 2026)",
+   "source": "Legacies of the Age of Darkness v1.1 (EN)",
    "aliases": [
     "Plasma-caster"
    ]
@@ -26084,7 +25744,7 @@
     "Plasma"
    ],
    "lang": "en",
-   "source": "Wahapedia – Horus Heresy 3e éd. (consulté le 14 nov. 2026)",
+   "source": "Legacies of the Age of Darkness v1.1 (EN)",
    "aliases": [
     "Plasma-caster"
    ]
@@ -26111,7 +25771,7 @@
     "Disintegrator"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Adrathic devastator",
@@ -26135,7 +25795,7 @@
     "Disintegrator"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Adrathic desolator",
@@ -26159,7 +25819,7 @@
     "Disintegrator"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus blaze cannon - Concentrated fire",
@@ -26183,7 +25843,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus blaze cannon - Burst fire",
@@ -26207,7 +25867,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus blaze carronade - Concentrated fire",
@@ -26231,7 +25891,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus blaze carronade - Burst fire",
@@ -26255,7 +25915,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Arachnus storm cannon - Concentrated fire",
@@ -26279,7 +25939,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Arachnus storm cannon - Burst fire",
@@ -26303,7 +25963,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus storm carronade - Concentrated fire",
@@ -26327,7 +25987,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Arachnus storm carronade - Burst fire",
@@ -26351,7 +26011,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Corvae las-pulser",
@@ -26375,7 +26035,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Infernus incinerator",
@@ -26399,7 +26059,7 @@
     "Flame"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Infernus firepike",
@@ -26423,7 +26083,7 @@
     "Flame"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Infernus firebomb clusters",
@@ -26447,7 +26107,7 @@
     "Flame"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Iliastus accelerator fusil",
@@ -26471,7 +26131,7 @@
     "Auto"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Iliastus accelerator cannon",
@@ -26495,7 +26155,7 @@
     "Auto"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Iliastus accelerator culverin",
@@ -26519,7 +26179,7 @@
     "Auto"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Kinetic destroyer",
@@ -26543,7 +26203,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Lastrum storm bolter",
@@ -26567,7 +26227,7 @@
     "Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Lastrum bolt cannon",
@@ -26591,7 +26251,7 @@
     "Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin Lastrum bolt cannon",
@@ -26615,7 +26275,7 @@
     "Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Twin neutronium cascade projector",
@@ -26639,7 +26299,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Neutronium magna-cascade cannon",
@@ -26663,7 +26323,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Spiculus missile launcher",
@@ -26687,7 +26347,7 @@
     "Missile"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Spiculus heavy missile pod",
@@ -26711,7 +26371,7 @@
     "Missile"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Hellion heavy cannon array",
@@ -26735,7 +26395,7 @@
     "Auto"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Vratine heavy missiles",
@@ -26759,7 +26419,7 @@
     "Missile"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Guardian spear (Ranged)",
@@ -26783,7 +26443,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Guardian spear"
    ]
@@ -26810,7 +26470,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Sentinel warblade"
    ]
@@ -26837,7 +26497,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Verutum lance"
    ]
@@ -26864,7 +26524,7 @@
     "Las"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Achillus dreadspear"
    ]
@@ -26891,7 +26551,7 @@
     "Flame"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Galatus warblade"
    ]
@@ -26918,7 +26578,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Eternity spear"
    ]
@@ -26945,7 +26605,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Guardian spear"
    ]
@@ -26972,7 +26632,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Sentinel warblade"
    ]
@@ -26999,7 +26659,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Verutum lance"
    ]
@@ -27026,7 +26686,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Achillus dreadspear"
    ]
@@ -27053,7 +26713,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Galatus warblade"
    ]
@@ -27080,7 +26740,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Eternity spear"
    ]
@@ -27107,7 +26767,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Solarite power gauntlet",
@@ -27131,7 +26791,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Solarite power talon",
@@ -27155,7 +26815,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Solarite power lance - Charging strike",
@@ -27179,7 +26839,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Solarite power lance - Defensive strike",
@@ -27203,7 +26863,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Telemon caestus",
@@ -27227,7 +26887,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Paired Telemon caestus",
@@ -27251,7 +26911,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Neutronium cascade mine",
@@ -27275,7 +26935,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Execution blade",
@@ -27299,7 +26959,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "The Apollonian Spear (Ranged)",
@@ -27323,7 +26983,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "The Apollonian Spear"
    ]
@@ -27350,7 +27010,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "The Apollonian Spear"
    ]
@@ -27377,7 +27037,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Adrasite spear (Ranged)",
@@ -27401,7 +27061,7 @@
     "Assault, Disintegrator"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Adrasite spear"
    ]
@@ -27428,7 +27088,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Adrasite spear"
    ]
@@ -27455,7 +27115,7 @@
     "Assault, Melta"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Pyrithite spear"
    ]
@@ -27482,7 +27142,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026",
+   "source": "Liber Custodes (EN, 2026)",
    "aliases": [
     "Pyrithite spear"
    ]
@@ -27509,7 +27169,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Needlespine Blaster - Needlespine launcher (Secondary)",
@@ -27533,7 +27193,7 @@
     "Assault, Needle"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Nemesii Blade",
@@ -27557,7 +27217,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Neural Shredder",
@@ -27581,7 +27241,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Poison Blades",
@@ -27605,7 +27265,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Phase sword",
@@ -27629,7 +27289,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Animus speculum",
@@ -27653,7 +27313,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Psyk-out Bombs",
@@ -27677,7 +27337,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Executioner pistol - Bolt pistol (Primary)",
@@ -27701,7 +27361,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Executioner pistol - Needle pistol (Secondary)",
@@ -27725,7 +27385,7 @@
     "Assault, Needle"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Neuro-gauntlet",
@@ -27749,7 +27409,7 @@
     "Assault, Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Sympatic dataspikes",
@@ -27773,7 +27433,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Toxin ejector",
@@ -27797,7 +27457,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Poison globes",
@@ -27821,7 +27481,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Hookfang",
@@ -27845,7 +27505,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Assassin’s blade",
@@ -27869,7 +27529,7 @@
     "Power"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Exitus rifle",
@@ -27893,7 +27553,7 @@
     "-"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Exitus pistol",
@@ -27917,7 +27577,7 @@
     "Assault"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Adrastus bolt caliver - Bolt volley (Primary)",
@@ -27941,7 +27601,7 @@
     "Bolt"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Adrastus bolt caliver - Adrathic beam (Secondary)",
@@ -27965,7 +27625,7 @@
     "Disintegrator"
    ],
    "lang": "en",
-   "source": "Liber Custodes (EN, 2026) — relevé Wahapedia, 14 nov. 2026"
+   "source": "Liber Custodes (EN, 2026)"
   },
   {
    "name": "Grenades Frag",
@@ -27988,7 +27648,7 @@
     "Explosion (3\")",
     "Assaut"
    ],
-   "source": "Wahapedia (EN) — profil absent des Libers FR",
+   "source": "Livre de règles (EN)",
    "aliases": [
     "Frag grenades"
    ]
@@ -27999,19 +27659,22 @@
    "name": "Maison Impériale",
    "freeDet": "maisnie-roturiere",
    "unlimitedAdv": "q-seigneur",
-   "summary": "Cour Baronniale : un Détachement Additionnel de Maisnie Roturière sans Avantage de Rang ; Seigneur Preux sans limite 0-1 ; Vœu de Domination."
+   "summary": "Cour Baronniale : un Détachement Additionnel de Maisnie Roturière sans Avantage de Rang ; Seigneur Preux sans limite 0-1 ; Vœu de Domination.",
+   "reaction": "Cri de Ralliement"
   },
   "Questoris Mechanicum": {
    "name": "Vassaux du Mechanicum",
    "freeDet": "serre-automates",
    "unlimitedAdv": "q-precepteur",
-   "summary": "Serviteurs de la Machine : une Serre d'Automates sans Avantage de Rang ; Précepteur sans limite 0-1 ; Vœu d'Obéissance."
+   "summary": "Serviteurs de la Machine : une Serre d'Automates sans Avantage de Rang ; Précepteur sans limite 0-1 ; Vœu d'Obéissance.",
+   "reaction": "Purge Rad"
   },
   "Questoris Mendicus": {
    "name": "Compagnie de Sans-fief",
    "freeDet": "serre-armigeres",
    "anyRank": true,
-   "summary": "Fidèles Affidés : une Serre d'Armigères sans Avantage de Rang ; chaque Chevalier peut recevoir un Rang de Maisonnée comme s'il occupait une Case Principale ; Vœu de Belligérance."
+   "summary": "Fidèles Affidés : une Serre d'Armigères sans Avantage de Rang ; chaque Chevalier peut recevoir un Rang de Maisonnée comme s'il occupait une Case Principale ; Vœu de Belligérance.",
+   "reaction": "Fin Valeureuse"
   }
  },
  "legionOptions": [
@@ -41514,6 +41177,53 @@
      }
     ]
    }
+  },
+  {
+   "id": "zm-breacher-charges",
+   "faction": null,
+   "legacy": false,
+   "match": {
+    "subtype": "Command|Sergeant|État-major|Sergent",
+    "hasItem": [
+     "Bouclier d'abordage",
+     "Boarding shield",
+     "Bouclier d'abordage modèle Argyrum"
+    ]
+   },
+   "option": {
+    "text": "Zone Mortalis : un modèle État-major ou Sergent équipé d'un bouclier d'abordage peut recevoir des charges de brèche pour +10 Points.",
+    "max": 1,
+    "choices": [
+     {
+      "name": "Breacher charges",
+      "points": 10
+     }
+    ]
+   },
+   "ref": "Journal Tactica: Zone Mortalis (EN)"
+  },
+  {
+   "id": "da-artificia-kill-switch",
+   "faction": "Dark Angels",
+   "legacy": true,
+   "match": {
+    "subtype": "État-major|Command"
+   },
+   "option": {
+    "text": "Artificia kill-switch: any Model with the Command Sub-Type in the Primary Detachment of an Army that includes an Excindio Battle-automata may have an artificia kill-switch selected for it for +10 Points per Model.",
+    "max": "models",
+    "modelsSubtype": "État-major|Command",
+    "needsArmyUnit": "dark-angels-excindio-battle-automata",
+    "choices": [
+     {
+      "name": "Artificia kill-switch",
+      "points": 10
+     }
+    ],
+    "legacy": true,
+    "lang": "en"
+   },
+   "ref": "Legacies of the Age of Darkness v1.1 (EN) p. 83"
   }
  ],
  "subfactionEffects": {
@@ -41585,6 +41295,345 @@
     "summary": "A Unit of Interceptors in Aerial Reserves attacks enemy Flyers entering play from Aerial Reserves.",
     "cost": 1,
     "when": "traits:Interceptor"
+   },
+   {
+    "name": "Battlelust",
+    "summary": "Slaanesh: after an enemy Shooting Attack (not all-Disintegrator) targeting the Reacting Unit has removed casualties, roll a dice; each Model may move up to that many inches, then gains +1 Initiative until the end of its next Player Turn. Once per Player Turn.",
+    "cost": 1,
+    "when": "traits:Slaanesh",
+    "ref": "Journal Tactica: The Battle for the Signus Cluster – Assault on Kol (EN)"
+   },
+   {
+    "name": "Infernal Mitosis",
+    "summary": "Advanced Reaction (1 Reaction Point): when an enemy Shooting Attack (not only Disintegrator weapons) targets a Unit with a majority of Models with this rule, each Pink Horror removed as a casualty is replaced by 2 Blue Horrors placed in coherency, not within 1\" of enemies.",
+    "cost": 1,
+    "when": "traits:Tzeentch",
+    "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+   },
+   {
+    "name": "Warpshield",
+    "summary": "Fateweaving psychic reaction: when a Unit with a Fateweaver Model is targeted by a Shooting Attack (Step 3), Manifestation Check; success = Shrouded (5+) Damage Mitigation for the Unit this Sub-Phase (1 RP paid only on success).",
+    "cost": 1,
+    "when": "traits:Fateweaver",
+    "ref": "Journal Tactica: Prospero Burns – The Judgement of Valdor (EN)"
+   },
+   {
+    "name": "Take Cover",
+    "summary": "Zone Mortalis only. Step 1 of an enemy Shooting Attack: the targeted Unit moves up to D6\" then gains Shrouded (6+) for that attack.",
+    "cost": 1,
+    "when": "always",
+    "ref": "Journal Tactica: Zone Mortalis (EN)"
+   },
+   {
+    "name": "Bypass Cogitator",
+    "summary": "Zone Mortalis only. After an enemy Unit moves: a Unit with Battlesmith (X), no Model within 8\" of an enemy, may try to open/close up to X Doorways, one Intelligence Check each.",
+    "cost": 1,
+    "when": "always",
+    "ref": "Journal Tactica: Zone Mortalis (EN)"
+   },
+   {
+    "name": "Concealed Ambush",
+    "summary": "Movement Phase after an enemy Unit ends a Move: a Reserves Unit made only of Models with Concealed Positions is set up within 6\" of it, at least 5\" from enemy Models, not in the enemy Deployment Zone; it then makes a Snap Shot Shooting Attack at the triggering Unit or a Disordered Charge against it.",
+    "cost": 1,
+    "when": "always",
+    "ref": "Journal Tactica: The Isstvan V Dropsite Massacre – Part One (EN)"
+   },
+   {
+    "name": "Désir Retors",
+    "summary": "Quand une unité entièrement Emperor's Children est la cible d'une Charge (fin de l'Étape 2), elle devient Stupéfiée et gagne Insensible à la Douleur (5+) pour la Phase d'Assaut.",
+    "cost": 1,
+    "when": "rite:ec-h",
+    "rite": "ec-h",
+    "faction": "Emperor's Children",
+    "replacesLegionReaction": true,
+    "lang": "fr",
+    "ref": "Liber Hereticus p. 129"
+   },
+   {
+    "name": "Charge Furieuse",
+    "summary": "À la fin de l'Étape 4 d'une Charge visant une unité entièrement World Eaters qui a perdu au moins une Figurine aux Attaques de Volée : l'unité devient Livrée aux Clous et fait un Jet de Charge pour contre-charger l'assaillant.",
+    "cost": 1,
+    "when": "rite:we-h",
+    "rite": "we-h",
+    "faction": "World Eaters",
+    "replacesLegionReaction": true,
+    "lang": "fr",
+    "ref": "Liber Hereticus p. 185"
+   },
+   {
+    "name": "Joute!",
+    "summary": "Une unité entièrement de Chevaliers à 12\" d'une unité ennemie qui Charge une autre unité amie fait un Jet de Charge pour la charger à son tour (fin de l'Étape 3).",
+    "cost": 1,
+    "when": "types:Chevalier|Knight",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 45"
+   },
+   {
+    "name": "Orientation de Bouclier",
+    "summary": "Gratuite : contre une Attaque de Tir visant une unité de Chevaliers, +1 à la Sauvegarde Invulnérable de l'Arc Avant pour cette attaque, puis -1 contre les tirs suivants jusqu'à la fin du Tour.",
+    "cost": 0,
+    "when": "types:Chevalier|Knight",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 45"
+   },
+   {
+    "name": "Piétinement",
+    "summary": "Quand une unité ennemie d'Infanterie, de Cavalerie ou d'Automates finit un déplacement à 8\" et en vue, une unité de Chevaliers avance de son Initiative vers elle et la piétine (gabarit de 3\" : Touches de Force égale à ses PC de base, PA 3, Dégâts 2).",
+    "cost": 1,
+    "when": "types:Chevalier|Knight",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 44"
+   },
+   {
+    "name": "Cri de Ralliement",
+    "summary": "Une fois par Bataille, quand l'adversaire marque des Points de Victoire à sa Phase de Fin : un Jet de Réparation pour chacun de vos Chevaliers.",
+    "cost": 1,
+    "when": "faction:Questoris Imperialis",
+    "faction": "Questoris Imperialis",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 15"
+   },
+   {
+    "name": "Purge Rad",
+    "summary": "À la fin de l'Étape 5 d'un Combat : chaque unité ennemie au contact du Chevalier subit une Touche par Figurine engagée (F 2, PA 5, D 1, Phage (E), Empoisonnée (2+)), puis le Round de Combat s'achève.",
+    "cost": 1,
+    "when": "faction:Questoris Mechanicum",
+    "faction": "Questoris Mechanicum",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 17"
+   },
+   {
+    "name": "Fin Valeureuse",
+    "summary": "Quand un Chevalier Questoris Mendicus perd son dernier PC au Tour adverse, il résout aussitôt Explose (X) comme sur un 6, puis il est Retiré comme Perte.",
+    "cost": 1,
+    "when": "faction:Questoris Mendicus",
+    "faction": "Questoris Mendicus",
+    "army": "quest",
+    "lang": "fr",
+    "ref": "Liber Questoris p. 19"
+   },
+   {
+    "name": "Form Ranks!",
+    "summary": "When an enemy Unit ends a move within 12\", an Infantry Unit of Solar Auxilia (no Bulky) moves up to its Initiative into close order and gains a 5+ Invulnerable Save against Shooting Attacks for the rest of the turn.",
+    "cost": 1,
+    "when": "traits:Solar Auxilia",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 107"
+   },
+   {
+    "name": "Fire Support!",
+    "summary": "When an all-Solar Auxilia Infantry Unit (no Bulky) is shot at, it moves up to its Initiative, then a friendly Solar Auxilia Model with a Barrage weapon within 12\" shoots the attacking Unit.",
+    "cost": 1,
+    "when": "traits:Solar Auxilia",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 107"
+   },
+   {
+    "name": "Fix Bayonets!",
+    "summary": "After a successful Charge Roll against an all-Solar Auxilia Unit, its Models attack the charging Unit with Bayonet weapons first; casualties count for Combat Resolution.",
+    "cost": 1,
+    "when": "traits:Solar Auxilia",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 108"
+   },
+   {
+    "name": "Bring It Down!",
+    "summary": "After a successful Charge Roll by a Unit with a Walker, Automata, Malefic or Bulky (3+) Model against an all-Solar Auxilia Unit, that Unit attacks the chargers with its Detonation weapons.",
+    "cost": 1,
+    "when": "designation:calibanite-jaegers",
+    "designation": "calibanite-jaegers",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 50"
+   },
+   {
+    "name": "Redouble",
+    "summary": "When an all-Solar Auxilia Infantry Unit (no Bulky) passes a Cool or Leadership Check against a Tactical Status in the enemy Shooting Phase, it and nearby allies may make a move.",
+    "cost": 1,
+    "when": "designation:archite-palatines",
+    "designation": "archite-palatines",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 52"
+   },
+   {
+    "name": "Weather the Storm",
+    "summary": "An all-Solar Auxilia Infantry or Cavalry Unit ignores a failed Pinning, Suppressive or Stun Check in the enemy Shooting Phase.",
+    "cost": 1,
+    "when": "designation:selucid-thorakites",
+    "designation": "selucid-thorakites",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 54"
+   },
+   {
+    "name": "Chosen Ground",
+    "summary": "Once per Battle, free: an all-Solar Auxilia Infantry Unit within 3\" of an Objective that fails a Panic Check in the enemy Assault Phase is not Routed and must choose Hold.",
+    "cost": 0,
+    "when": "designation:chogorian-limitanei",
+    "designation": "chogorian-limitanei",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 56",
+    "oncePerBattle": true
+   },
+   {
+    "name": "Hunter's Strike",
+    "summary": "Once per Battle, free: when an enemy Unit arrives from Reserves, an all-Solar Auxilia Infantry Unit moves towards it, then makes a Charge Roll against it.",
+    "cost": 0,
+    "when": "designation:fenrisian-kaerls",
+    "designation": "fenrisian-kaerls",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 58",
+    "oncePerBattle": true
+   },
+   {
+    "name": "Steadfast Bulwark",
+    "summary": "A Solar Auxilia Unit in Cover targeted by a Shooting Attack gains +1 Toughness for that Shooting Phase.",
+    "cost": 1,
+    "when": "designation:inwit-phalangites",
+    "designation": "inwit-phalangites",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 60"
+   },
+   {
+    "name": "Combat Haze",
+    "summary": "When a Solar Auxilia Infantry Unit would be Routed by a failed check in the Shooting Phase, it ignores it and gains Heedless and Impact (A) for the rest of the Battle.",
+    "cost": 1,
+    "when": "designation:nostraman-damnatii",
+    "designation": "nostraman-damnatii",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 62"
+   },
+   {
+    "name": "Counter-assault",
+    "summary": "When an enemy Unit ends a move within 6\" of an all-Solar Auxilia Infantry Unit (no Bulky), that Unit may Charge it.",
+    "cost": 1,
+    "when": "designation:saiphan-elevatii",
+    "designation": "saiphan-elevatii",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 64"
+   },
+   {
+    "name": "Cerebral Augments",
+    "summary": "When an all-Solar Auxilia Infantry Unit (no Bulky) fails a Panic Check in the Shooting or Assault Phase, it suffers D3 Wounds instead of becoming Routed.",
+    "cost": 1,
+    "when": "designation:medusan-chainshroud",
+    "designation": "medusan-chainshroud",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 66"
+   },
+   {
+    "name": "Butcher's Due",
+    "summary": "A Solar Auxilia Unit makes a Shooting Attack against an enemy Unit that Disengages or Falls Back from combat in the Assault Phase.",
+    "cost": 1,
+    "when": "designation:nagrakal-thraexii",
+    "designation": "nagrakal-thraexii",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 68"
+   },
+   {
+    "name": "Combined Arms",
+    "summary": "When a friendly Unit is charged, a Solar Auxilia Unit within 12\" with Line of Sight shoots the charger; any wound makes the Charge Disordered.",
+    "cost": 1,
+    "when": "designation:ultramar-high-guard",
+    "designation": "ultramar-high-guard",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 70"
+   },
+   {
+    "name": "Outlast",
+    "summary": "When enemy shooting forces a Panic Check on a Solar Auxilia Unit, it skips the check and may fire back with Snap Shots.",
+    "cost": 1,
+    "when": "designation:barbaran-ambaxtoi",
+    "designation": "barbaran-ambaxtoi",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 72"
+   },
+   {
+    "name": "Psy-shock",
+    "summary": "When enemy shooting forces a Panic Check on a Solar Auxilia Unit, both it and the shooting Unit suffer the Warp Rupture result of the Perils of the Warp Table.",
+    "cost": 1,
+    "when": "designation:prosperine-spireguard",
+    "designation": "prosperine-spireguard",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 74"
+   },
+   {
+    "name": "Warmaster's Spite",
+    "summary": "When an enemy Unit Falls Back in the Movement Phase, a Solar Auxilia Unit and nearby allies move directly towards it.",
+    "cost": 1,
+    "when": "designation:cthonian-headhunters",
+    "designation": "cthonian-headhunters",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 76"
+   },
+   {
+    "name": "Undying Fanaticism",
+    "summary": "When the last Model of an all-Solar Auxilia Infantry Unit is removed in combat, it first attacks with Attacks equal to the enemy Models remaining in the Combat.",
+    "cost": 1,
+    "when": "designation:colchisian-torquatii",
+    "designation": "colchisian-torquatii",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 78"
+   },
+   {
+    "name": "Dutiful Endurance",
+    "summary": "An all-Solar Auxilia Infantry Unit (no Bulky) targeted by a Shooting Attack gains Feel No Pain for the Phase, then becomes Pinned.",
+    "cost": 1,
+    "when": "designation:proximan-sacramentii",
+    "designation": "proximan-sacramentii",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 80"
+   },
+   {
+    "name": "Displacement",
+    "summary": "When charged, an all-Solar Auxilia Infantry Unit (no Bulky) moves up to its Initiative, then makes a Volley Attack with its ranged weapons counting as Assault.",
+    "cost": 1,
+    "when": "designation:therion-velites",
+    "designation": "therion-velites",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 82"
+   },
+   {
+    "name": "Diversion",
+    "summary": "When the enemy shoots a Unit near an all-Solar Auxilia Infantry Unit, the shooters must pass a Cool Check or switch target to the Solar Auxilia Unit; if they pass, they fire Snap Shots.",
+    "cost": 1,
+    "when": "designation:sparatoi-vindicta",
+    "designation": "sparatoi-vindicta",
+    "army": "aux",
+    "lang": "en",
+    "ref": "Liber Auxilia (EN) p. 84"
+   },
+   {
+    "name": "Tactical Displacement",
+    "summary": "When an all-Divisio Assassinorum Unit is targeted by a Shooting Attack, its Models move up to their Intelligence in inches (not within 1\" of enemies); if the attackers lose Line of Sight or range, they may pick another target.",
+    "cost": 1,
+    "when": "traits:Divisio Assassinorum",
+    "faction": "Divisio Assassinorum",
+    "lang": "en",
+    "ref": "Talons of the Emperor – Legacies v1.1 (EN) p. 52"
    }
   ],
   "legion": {
@@ -41705,6 +41754,206 @@
    "Routed"
   ],
   "note": "The Reactive Player has a Reaction Allotment of 1 in each Turn (other Special Rules can increase it). No Unit may make more than one Reaction in any Turn. A Unit that is Stunned, Routed or Locked in Combat may never make a Reaction.",
-  "source": "Wahapedia (EN), Principles of Combat & Liber Astartes / Hereticus — relevé 24 nov. 2026"
- }
+  "source": "Livre de règles, Liber Astartes et Liber Hereticus (EN)"
+ },
+ "designations": [
+  {
+   "id": "calibanite-jaegers",
+   "army": "aux",
+   "name": "Calibanite Jaegers",
+   "legion": "Dark Angels",
+   "reaction": "Bring It Down!",
+   "barred": "Fix Bayonets!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 50"
+  },
+  {
+   "id": "archite-palatines",
+   "army": "aux",
+   "name": "Archite Palatines",
+   "legion": "Emperor's Children",
+   "reaction": "Redouble",
+   "barred": "Fire Support!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 52"
+  },
+  {
+   "id": "selucid-thorakites",
+   "army": "aux",
+   "name": "Selucid Thorakites",
+   "legion": "Iron Warriors",
+   "reaction": "Weather the Storm",
+   "barred": "Evade",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 54"
+  },
+  {
+   "id": "chogorian-limitanei",
+   "army": "aux",
+   "name": "Chogorian Limitanei",
+   "legion": "White Scars",
+   "reaction": "Chosen Ground",
+   "barred": "Fire Support!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 56"
+  },
+  {
+   "id": "fenrisian-kaerls",
+   "army": "aux",
+   "name": "Fenrisian Kaerls",
+   "legion": "Space Wolves",
+   "reaction": "Hunter's Strike",
+   "barred": "Fire Support!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 58"
+  },
+  {
+   "id": "inwit-phalangites",
+   "army": "aux",
+   "name": "Inwit Phalangites",
+   "legion": "Imperial Fists",
+   "reaction": "Steadfast Bulwark",
+   "barred": "Reposition",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 60"
+  },
+  {
+   "id": "nostraman-damnatii",
+   "army": "aux",
+   "name": "Nostraman Damnatii",
+   "legion": "Night Lords",
+   "reaction": "Combat Haze",
+   "barred": "Fix Bayonets!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 62"
+  },
+  {
+   "id": "saiphan-elevatii",
+   "army": "aux",
+   "name": "Saiphan Elevatii",
+   "legion": "Blood Angels",
+   "reaction": "Counter-assault",
+   "barred": "Reposition",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 64"
+  },
+  {
+   "id": "medusan-chainshroud",
+   "army": "aux",
+   "name": "Medusan Chainshroud",
+   "legion": "Iron Hands",
+   "reaction": "Cerebral Augments",
+   "barred": "Evade",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 66"
+  },
+  {
+   "id": "nagrakal-thraexii",
+   "army": "aux",
+   "name": "Nagrakal Thraexii",
+   "legion": "World Eaters",
+   "reaction": "Butcher's Due",
+   "barred": "Fire Support!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 68"
+  },
+  {
+   "id": "ultramar-high-guard",
+   "army": "aux",
+   "name": "Ultramar High Guard",
+   "legion": "Ultramarines",
+   "reaction": "Combined Arms",
+   "barred": "Reposition",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 70"
+  },
+  {
+   "id": "barbaran-ambaxtoi",
+   "army": "aux",
+   "name": "Barbaran Ambaxtoi",
+   "legion": "Death Guard",
+   "reaction": "Outlast",
+   "barred": "Reposition",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 72"
+  },
+  {
+   "id": "prosperine-spireguard",
+   "army": "aux",
+   "name": "Prosperine Spireguard",
+   "legion": "Thousand Sons",
+   "reaction": "Psy-shock",
+   "barred": "Form Ranks!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 74"
+  },
+  {
+   "id": "cthonian-headhunters",
+   "army": "aux",
+   "name": "Cthonian Headhunters",
+   "legion": "Sons of Horus",
+   "reaction": "Warmaster's Spite",
+   "barred": "Form Ranks!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 76"
+  },
+  {
+   "id": "colchisian-torquatii",
+   "army": "aux",
+   "name": "Colchisian Torquatii",
+   "legion": "Word Bearers",
+   "reaction": "Undying Fanaticism",
+   "barred": "Evade",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 78"
+  },
+  {
+   "id": "proximan-sacramentii",
+   "army": "aux",
+   "name": "Proximan Sacramentii",
+   "legion": "Salamanders",
+   "reaction": "Dutiful Endurance",
+   "barred": "Evade",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 80"
+  },
+  {
+   "id": "therion-velites",
+   "army": "aux",
+   "name": "Therion Velites",
+   "legion": "Raven Guard",
+   "reaction": "Displacement",
+   "barred": "Form Ranks!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 82"
+  },
+  {
+   "id": "sparatoi-vindicta",
+   "army": "aux",
+   "name": "Sparatoi Vindicta",
+   "legion": "Alpha Legion",
+   "reaction": "Diversion",
+   "barred": "Form Ranks!",
+   "lang": "en",
+   "source": "Liber Auxilia (EN)",
+   "ref": "Liber Auxilia (EN) p. 84"
+  }
+ ]
 }
